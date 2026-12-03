@@ -64,6 +64,20 @@ The laboratory photos are kept in the local `images/` folder so the page is easy
 
 ![Lab Signal photo 2026-06-04 150532 005](./images/lab-signal-2026-06-04-150532-005.jpeg)
 
+## Lab photos, 8 September 2026
+
+![Lab photo 2026-09-08 1](./images/lab-2026-09-08-01.jpg)
+
+![Lab photo 2026-09-08 2](./images/lab-2026-09-08-02.jpg)
+
+![Lab photo 2026-09-08 3](./images/lab-2026-09-08-03.jpg)
+
+![Lab photo 2026-09-08 4](./images/lab-2026-09-08-04.jpg)
+
+![Lab photo 2026-09-08 5](./images/lab-2026-09-08-05.jpg)
+
+![Lab photo 2026-09-08 6](./images/lab-2026-09-08-06.jpg)
+
 ## Related pages
 
 - [Team](../readme.md) — people, partners, and the lab
