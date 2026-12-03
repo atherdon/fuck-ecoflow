@@ -13,7 +13,7 @@ Notes from partner engineering and small product ideas that sit beside the main 
 ## Start here
 
 - [Box "Physics"](./charging-station/physicist.md) — write-up of the case
-- [Simple products](./simple-products/readme.md) — frogs, powerbanks, USB-to-XT60, spider, wire extenders
+- [Simple products](./simple-products/readme.md) — frogs, powerbanks, USB-to-XT60, spider, wire extenders, LED-to-USB stripes
 - [Lesnik](./lesnik/readme.md)
 - [Dmytro's notes](./Kyiv-Mohyla-Academy/Dmytro-en.md)
 
