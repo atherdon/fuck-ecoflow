@@ -25,6 +25,7 @@ sidebar_position: 999
 | `01-outsourcing-engineering/powerbank/reamd.md` | 01-outsourcing-engineering/powerbank/reamd |
 | `01-outsourcing-engineering/readme.md` | Outsourcing engineering |
 | `01-outsourcing-engineering/simple-products/diy-powerbanks-for-drops/diy-powerbanks-for-drops.md` | 01-outsourcing-engineering/simple-products/diy-powerbanks-for-drops/diy-powerbanks-for-drops |
+| `01-outsourcing-engineering/simple-products/led-to-usb-stripes.md` | LED-to-USB Stripes |
 | `01-outsourcing-engineering/simple-products/motorolla-frogs/readme.md` | Motorolla Frogs |
 | `01-outsourcing-engineering/simple-products/one-use-diy-powerbanks/diy-powerbanks-for-drops.md` | 01-outsourcing-engineering/simple-products/one-use-diy-powerbanks/diy-powerbanks-for-drops |
 | `01-outsourcing-engineering/simple-products/one-use-diy-powerbanks/readme.md` | 01-outsourcing-engineering/simple-products/one-use-diy-powerbanks/readme |
