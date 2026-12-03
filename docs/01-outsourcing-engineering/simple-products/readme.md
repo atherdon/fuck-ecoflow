@@ -1,5 +1,5 @@
 ---
-description: "Small product notes: frogs, powerbanks, USB-to-XT60 leads, spider, and wire extenders."
+description: "Small product notes: frogs, powerbanks, USB-to-XT60 leads, spider, wire extenders, and LED-to-USB stripes."
 title: Simple Products
 ---
 
@@ -29,6 +29,9 @@ title: Simple Products
 ### Подовжувачі для зарядних станцій
 - [wire-extenders/wire-extenders-ua.md](pathname:///fuck-ecoflow/uk/docs/outsourcing-engineering/simple-products/wire-extenders/)
 
+### LED-to-USB Stripes
+- [led-to-usb-stripes.md](pathname:///fuck-ecoflow/uk/docs/outsourcing-engineering/simple-products/led-to-usb-stripes)
+
 
 
 
@@ -48,6 +51,9 @@ title: Simple Products
 
 ### 5. Spider
 - [spider/english.md](spider/english.md)
+
+### LED-to-USB Stripes
+- [led-to-usb-stripes.md](led-to-usb-stripes.md)
 
 
 

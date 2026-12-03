@@ -64,6 +64,22 @@ These connect directly to a USB-A or USB-C port (via adapter if needed) with no 
 
 From the procurement list: [Led стрічка 30м (OEM)](https://prom.ua/ua/p46131166-led-lenta-oem.html) — 999 грн.
 
+## Connectors and cables
+
+From the comments on [issue #207](https://github.com/atherdon/fuck-ecoflow/issues/207):
+
+- [Коннектор роз'єм живлення Power Jack штекер 12В (5.5×2.1ММ) мама](https://prom.ua/ua/p2031352756-konnektor-razem-pitaniya.html)
+- [Роз'єм живлення POWER JACK штекер з клемною гвинтовою колодкою МАМА Mather DC 12В (5.5×2.1мм)](https://prom.ua/ua/p2119223185-razem-pitaniya-power.html)
+- [Кабель-подовжувач перемикач живлення 12-24V для LED стрічки](https://prom.ua/ua/p2076041289-kabel-udlinitel-pereklyuchatel.html)
+- [Кабель-подовжувач 3 метри, штекер живлення 2.1х5.5mm тато-мама](https://prom.ua/ua/p2084485080-kabel-udlinitel-metra.html)
+- [Кабель живлення плоский 2pin 26AWG для світлодіодної стрічки та LED пристроїв](https://prom.ua/ua/p2127073960-kabel-pitaniya-ploskij.html)
+- [Конектор для світлодіодної стрічки 5050 2pin + штекер живлення Power jack 2.1*5.5mm мама](https://prom.ua/ua/p2151075197-konnektor-dlya-svetodiodnoj.html)
+- [Герметичний з'єднувальний кабель IP67 WP 2pin комплект тато + мама](https://prom.ua/ua/p2623775593-germetichnyj-soedinitelnyj-kabel.html)
+- [USB Type-A штекер тато USB 2.0 під пайку розбірний металевий конектор для ремонту USB кабелю](https://prom.ua/ua/p2970878691-usb-type-shteker.html)
+- [Конектор USB для LED стрічки 5V](https://prom.ua/ua/p2638244013-konnektor-usb-dlya.html)
+- [Конектор для світлодіодних стрічок OEM SC-21-SW-12-5 10mm RGBW joint wire (дріт-затискач)](https://prom.ua/ua/p3240958729-konnektor-dlya-svetodiodnyh.html)
+- [Конектор для SMD стрічки 10мм Вологостійкий](https://prom.ua/ua/p2040446879-konnektor-dlya-smd.html)
+
 ## Power & connection notes
 
 - A typical low-power 5 V strip draws ~0.5–1.5 A per meter at full brightness. Stay within the USB port / power bank rating (often 2–3 A continuous).
