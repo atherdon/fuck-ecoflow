@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(lab): add the 8 September 2026 lab photos to Our lab page [`#206`](https://github.com/atherdon/fuck-ecoflow/pull/206)
 - docs: give Cyrillic note pages English URLs [`#199`](https://github.com/atherdon/fuck-ecoflow/pull/199)
 - docs: make the problem statement a standalone sidebar page [`#198`](https://github.com/atherdon/fuck-ecoflow/pull/198)
 - docs: remove the nl-wires reports page [`#197`](https://github.com/atherdon/fuck-ecoflow/pull/197)
@@ -207,6 +208,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- docs(lab): add the 8 September 2026 lab photos to Our lab page [`#200`](https://github.com/atherdon/fuck-ecoflow/issues/200)
 - docs(outsourcing): add Lesnik page with photos and video [`#89`](https://github.com/atherdon/fuck-ecoflow/issues/89)
 
 ### Commits
@@ -871,6 +873,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`fc0de18`](https://github.com/atherdon/fuck-ecoflow/commit/fc0de180cb3f145e0d749cbb7bb2f8f13dd99f98)
 - chore(changelog): regenerate after merged pull request [`ca8eee2`](https://github.com/atherdon/fuck-ecoflow/commit/ca8eee249356baea85427efb436898922c69310e)
 - chore(changelog): regenerate after merged pull request [`bcb263f`](https://github.com/atherdon/fuck-ecoflow/commit/bcb263f1374bb4599ecb829c64f4332f7f9e5124)
 - chore(changelog): regenerate after merged pull request [`d5d2b8c`](https://github.com/atherdon/fuck-ecoflow/commit/d5d2b8cc7672ddfd9e7400eeb211ebf3eb3fb2df)
