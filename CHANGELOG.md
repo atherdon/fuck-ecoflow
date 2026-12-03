@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs: include LED-to-USB stripes in Simple products [`#208`](https://github.com/atherdon/fuck-ecoflow/pull/208)
 - chore(deps): update dependency prettier to ^3.10.1 [`#205`](https://github.com/atherdon/fuck-ecoflow/pull/205)
 - docs(lab): add the 8 September 2026 lab photos to Our lab page [`#206`](https://github.com/atherdon/fuck-ecoflow/pull/206)
 - docs: give Cyrillic note pages English URLs [`#199`](https://github.com/atherdon/fuck-ecoflow/pull/199)
@@ -876,6 +877,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`27fa8a7`](https://github.com/atherdon/fuck-ecoflow/commit/27fa8a7fd6377c8c1c0634b4d0f59d54dda19b4c)
 - chore(changelog): regenerate after merged pull request [`a4981ad`](https://github.com/atherdon/fuck-ecoflow/commit/a4981adb00265ed96529cf3ecee11e02a0903f1c)
 - chore(changelog): regenerate after merged pull request [`fc0de18`](https://github.com/atherdon/fuck-ecoflow/commit/fc0de180cb3f145e0d749cbb7bb2f8f13dd99f98)
 - chore(changelog): regenerate after merged pull request [`ca8eee2`](https://github.com/atherdon/fuck-ecoflow/commit/ca8eee249356baea85427efb436898922c69310e)
@@ -988,6 +990,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Rename English version 3732d71d80698094be3ed814873789b2.md to English version.md [`2d268b3`](https://github.com/atherdon/fuck-ecoflow/commit/2d268b31e633625dc376a213ed948985f8c78e42)
 - Rename file for wire extenders documentation [`b246b8c`](https://github.com/atherdon/fuck-ecoflow/commit/b246b8c1169a6ea408d701f4e314e2c55997ccf2)
 - Rename English version full but CRAP 3672d71d806980f5ad5cf3026b5a4d4a.md to english-version-full-but-cra[.md [`09b51ed`](https://github.com/atherdon/fuck-ecoflow/commit/09b51ed4d8fa18b81ae5d485e76953a75f99b92d)
+- chore(docs-index): regenerate all-pages markdown list [`bf4e09b`](https://github.com/atherdon/fuck-ecoflow/commit/bf4e09b75ce8dba7842020a92131e6b78a7ff632)
 - Create readme.md [`5761f42`](https://github.com/atherdon/fuck-ecoflow/commit/5761f4212db4f6968a36163d96da9b06b9a477d8)
 - docs(readme): list npm run check:i18n [`c400fde`](https://github.com/atherdon/fuck-ecoflow/commit/c400fde237e52977bb99e7c5f8f1d3d40d6cb2c3)
 - chore(changelog): regenerate after merged pull request [`fb1590c`](https://github.com/atherdon/fuck-ecoflow/commit/fb1590c486513643486825524571ee8f4b3e924f)
