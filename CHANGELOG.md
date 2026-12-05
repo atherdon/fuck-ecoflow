@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(our-lab): remove unused and duplicate lab images [`#209`](https://github.com/atherdon/fuck-ecoflow/pull/209)
 - docs: include LED-to-USB stripes in Simple products [`#208`](https://github.com/atherdon/fuck-ecoflow/pull/208)
 - chore(deps): update dependency prettier to ^3.10.1 [`#205`](https://github.com/atherdon/fuck-ecoflow/pull/205)
 - docs(lab): add the 8 September 2026 lab photos to Our lab page [`#206`](https://github.com/atherdon/fuck-ecoflow/pull/206)
@@ -830,6 +831,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`be1a0af`](https://github.com/atherdon/fuck-ecoflow/commit/be1a0af19cf54e29acbbb99ae9a0c58c15f8038c)
 - chore(changelog): regenerate after merged pull request [`4712244`](https://github.com/atherdon/fuck-ecoflow/commit/4712244a54afa97471111591633dab0619a781ce)
 - chore(changelog): regenerate after merged pull request [`a40f5bf`](https://github.com/atherdon/fuck-ecoflow/commit/a40f5bf3eef9b9156eef60415eebe9078f17b40e)
 - chore(changelog): regenerate after merged pull request [`86409c2`](https://github.com/atherdon/fuck-ecoflow/commit/86409c2e085b0c315f80548765b23643da401117)
