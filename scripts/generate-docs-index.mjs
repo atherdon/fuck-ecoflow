@@ -71,7 +71,11 @@ const lines = [
 for (const full of files) {
   const rel = path.relative(docsRoot, full).replace(/\\/g, '/');
   const fm = parseFrontmatter(fs.readFileSync(full, 'utf8'));
-  const title = (fm.title || fm.sidebar_label || rel.replace(/\.(md|mdx)$/i, '')).replace(/\|/g, '\\|');
+  // Trim so leftover whitespace in titles or filename stems cannot produce
+  // extra spaces before table pipes (markdownlint MD060 / table-column-style).
+  const title = (fm.title || fm.sidebar_label || rel.replace(/\.(md|mdx)$/i, ''))
+    .trim()
+    .replace(/\|/g, '\\|');
   lines.push(`| \`${rel}\` | ${title} |`);
 }
 lines.push('');
