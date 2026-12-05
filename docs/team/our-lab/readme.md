@@ -26,7 +26,7 @@ The laboratory photos are kept in the local `images/` folder so the page is easy
 
 ![Main lab 3](./images/our-lab-07.png)
 
-![Main lab 4](./images/our-lab-08.png)
+![Main lab 4](./images/lab-signal-2026-03-30-133623-002.jpeg)
 
 ![Main lab 5](./images/our-lab-09.png)
 
@@ -48,21 +48,7 @@ The laboratory photos are kept in the local `images/` folder so the page is easy
 
 ## Additional lab photos
 
-![Lab Signal photo 2026-03-30 002](./images/lab-signal-2026-03-30-133623-002.jpeg)
-
 ![Lab Signal photo 2026-03-30 003](./images/lab-signal-2026-03-30-133623-003.jpeg)
-
-![Lab WhatsApp photo 2026-03-31 1](./images/lab-whatsapp-2026-03-31-054053-01.jpg)
-
-![Lab WhatsApp photo 2026-03-31 4](./images/lab-whatsapp-2026-03-31-054054-01.jpg)
-
-![Lab Signal photo 2026-06-04 150532 002](./images/lab-signal-2026-06-04-150532-002.jpeg)
-
-![Lab Signal photo 2026-06-04 150532 003](./images/lab-signal-2026-06-04-150532-003.jpeg)
-
-![Lab Signal photo 2026-06-04 150532 004](./images/lab-signal-2026-06-04-150532-004.jpeg)
-
-![Lab Signal photo 2026-06-04 150532 005](./images/lab-signal-2026-06-04-150532-005.jpeg)
 
 ## Lab photos, 8 September 2026
 
