@@ -60,7 +60,7 @@ sidebar_position: 999
 | `charging-station/notes/batteries/akb/lifepo4-instead-of-li-ion.md` | Акумулятори lifepo4 замість li ion (1) |
 | `charging-station/notes/batteries/batteries/MrS-workflow-batteries.md` | charging-station/notes/batteries/batteries/MrS-workflow-batteries |
 | `charging-station/notes/batteries/batteries2/Batteries.md` | charging-station/notes/batteries/batteries2/Batteries |
-| `charging-station/notes/batteries/hoverboard/hoverboard batteries2 .md` | charging-station/notes/batteries/hoverboard/hoverboard batteries2  |
+| `charging-station/notes/batteries/hoverboard/hoverboard batteries2 .md` | charging-station/notes/batteries/hoverboard/hoverboard batteries2 |
 | `charging-station/notes/batteries/readme.md` | Batteries |
 | `charging-station/notes/charge-control/charge-discharge-control.md` | charging-station/notes/charge-control/charge-discharge-control |
 | `charging-station/notes/charger-for-batteries/battery-charger.md` | Зарядний пристрій для АКБ |
