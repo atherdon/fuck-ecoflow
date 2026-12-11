@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- chore(deps): update node.js to v26.15.0 [`#212`](https://github.com/atherdon/fuck-ecoflow/pull/212)
 - fix(docs-index): trim titles so pages-index satisfies MD060 [`#210`](https://github.com/atherdon/fuck-ecoflow/pull/210)
 - chore(deps): update dependency sharp to ^0.35.6 [`#204`](https://github.com/atherdon/fuck-ecoflow/pull/204)
 - docs(our-lab): remove unused and duplicate lab images [`#209`](https://github.com/atherdon/fuck-ecoflow/pull/209)
@@ -881,6 +882,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`b7a9780`](https://github.com/atherdon/fuck-ecoflow/commit/b7a97805f23d93dc9148c7d9075563f918777dc4)
 - chore(changelog): regenerate after merged pull request [`4560483`](https://github.com/atherdon/fuck-ecoflow/commit/45604832e4a76557de46181641eb3aa961024426)
 - chore(changelog): regenerate after merged pull request [`12ce1cd`](https://github.com/atherdon/fuck-ecoflow/commit/12ce1cdca4b8e6b814fd11b23f249beb606fd86c)
 - chore(changelog): regenerate after merged pull request [`27fa8a7`](https://github.com/atherdon/fuck-ecoflow/commit/27fa8a7fd6377c8c1c0634b4d0f59d54dda19b4c)
