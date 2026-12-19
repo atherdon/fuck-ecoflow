@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs: organize unfinished charging-station notes as a brainstorming page [`#214`](https://github.com/atherdon/fuck-ecoflow/pull/214)
 - docs: put all Antey Energy content on one page [`#213`](https://github.com/atherdon/fuck-ecoflow/pull/213)
 - chore(deps): update node.js to v26.15.0 [`#212`](https://github.com/atherdon/fuck-ecoflow/pull/212)
 - fix(docs-index): trim titles so pages-index satisfies MD060 [`#210`](https://github.com/atherdon/fuck-ecoflow/pull/210)
@@ -339,6 +340,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(docs-index): regenerate all-pages markdown list [`f1ecc1b`](https://github.com/atherdon/fuck-ecoflow/commit/f1ecc1b5c5f3098888eaac0f4522c198e3defbaa)
 - 333 [`f4010cd`](https://github.com/atherdon/fuck-ecoflow/commit/f4010cd10e39091deb26d22708dfeb82c2ecc3c8)
 - Update readme.md [`378a810`](https://github.com/atherdon/fuck-ecoflow/commit/378a8107bdc4068add6f459ea63f45c480216bb5)
+- docs(charging-station): organize unfinished notes as a brainstorming page [`0a8b0ca`](https://github.com/atherdon/fuck-ecoflow/commit/0a8b0ca79b14ad376e54cca902440d01ea4c2825)
 - Fix MDX image styles for static rendering [`44633e3`](https://github.com/atherdon/fuck-ecoflow/commit/44633e31d14bd4c744c86ca2d39de30bd39cbe66)
 - Fix MDX image styles [`6f7c0d4`](https://github.com/atherdon/fuck-ecoflow/commit/6f7c0d42e932689005413e4d9c270148b0026ac8)
 - Create ai-is-stupid.md [`2cf83c9`](https://github.com/atherdon/fuck-ecoflow/commit/2cf83c9834445cbdc7c4ec809633e33d48993522)
@@ -836,6 +838,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`269057a`](https://github.com/atherdon/fuck-ecoflow/commit/269057ab45f1ebc4f5fd174183cc61ad0eafbe31)
 - chore(changelog): regenerate after merged pull request [`be1a0af`](https://github.com/atherdon/fuck-ecoflow/commit/be1a0af19cf54e29acbbb99ae9a0c58c15f8038c)
 - chore(changelog): regenerate after merged pull request [`4712244`](https://github.com/atherdon/fuck-ecoflow/commit/4712244a54afa97471111591633dab0619a781ce)
 - chore(changelog): regenerate after merged pull request [`a40f5bf`](https://github.com/atherdon/fuck-ecoflow/commit/a40f5bf3eef9b9156eef60415eebe9078f17b40e)
