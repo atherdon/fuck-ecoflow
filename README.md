@@ -68,6 +68,8 @@ Node.js **>= 26.13.1** (`engines` in `package.json`, pinned in `.nvmrc`; CI jobs
 
 The site is built in English (default, `/fuck-ecoflow/`) and Ukrainian (`/fuck-ecoflow/uk/`). `npm start -- --locale uk` runs the Ukrainian dev server. See [Translations](docs/maintainers/translations.md) for how to add or update a translation.
 
+The **Start here** page (`docs/intro.md`, Ukrainian: `i18n/uk/docusaurus-plugin-content-docs/current/intro.md`) is a landing page: a short overview with a photo of a completed case, quick links, a "Start here based on what you need" guide, and cards with a one-line description for every section. Its layout (hero, action buttons, card grids) is styled by the `.intro-*` classes at the end of `src/css/custom.css`, which follow the light and dark theme and stack into one column on phones. Both language versions keep the same structure and the same links; when you edit one, update the other.
+
 ## Git LFS
 
 Many images and videos are stored with **Git LFS**. Without `git lfs pull`, files may be tiny pointer stubs and the site will show broken media (build may still succeed with warnings).
