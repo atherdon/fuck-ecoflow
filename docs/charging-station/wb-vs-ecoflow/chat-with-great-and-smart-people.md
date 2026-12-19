@@ -247,7 +247,7 @@ _The smaller plastic tool box with foam insert from the AliExpress link._
 >
 > Rn i have only one box in my hands, others i gave away for making a charging station by Antey Energy boiz.
 > Wanna establish a solid contact with them, but still they are bizi and dont want to get me inside:
-> [Antey Energy charging station photos](../inspiration/readme.md#antey-energy-charging-station) _(11:36 PM)_
+> [Antey Energy charging station photos](../inspiration/antey-energy/readme.md#antey-energy-charging-station) _(11:36 PM)_
 
 ![Antey Energy charging station in a metal ammo box next to its charger](../inspiration/antey-energy/signal-2025-09-29-07-05-21-801.jpg)
 
@@ -350,12 +350,12 @@ _Today_
 - [DIY Portable Powerstation (Google Doc)](https://docs.google.com/document/d/1UMfly0OfGN5JFdITxgCq4EVsNlpK3LJ0mGq1wbi26cs/edit?usp=drivesdk) — plastic AMMO 50-P case from the doc.
 - [Case 03 — Number Three photos](../Y-completed-cases/03-number-three/number-three.md) (this repo) — two photos from that page.
 - [Smaller plastic tool box (AliExpress)](https://www.aliexpress.com/item/1005007922241712.html) — tool box product photo.
-- [Antey Energy charging station](../inspiration/readme.md#antey-energy-charging-station) (this repo) — one Antey Energy photo.
+- [Antey Energy charging station](../inspiration/antey-energy/readme.md#antey-energy-charging-station) (this repo) — one Antey Energy photo.
 - [Ammo boxes (Amerikaantje)](https://amerikaantje.be/product-category/uitrusting/jacht/munitiekoffers/) — metal cal .50 ammo box.
 - [Transport and ammo boxes (MILITARY shop)](https://military.eu/ua/c/taktichne-sporjadzhennja/jaschiki) — MFH M2A1 ammo box.
 - [LiitoKala LiFePO4 cell (AliExpress)](https://a.aliexpress.com/_mPkQRYF) — LiitoKala 60145 cell photo.
 
-The two GitHub links in the chat pointed to old file paths that no longer exist. They now point to the current pages in this repo: [Case 03 — Number Three](../Y-completed-cases/03-number-three/number-three.md) and the [Antey Energy section](../inspiration/readme.md#antey-energy-charging-station) of the Inspiration page.
+The two GitHub links in the chat pointed to old file paths that no longer exist. They now point to the current pages in this repo: [Case 03 — Number Three](../Y-completed-cases/03-number-three/number-three.md) and the [Antey Energy charging station photos](../inspiration/antey-energy/readme.md#antey-energy-charging-station) on the Antey Energy page.
 
 ---
 
