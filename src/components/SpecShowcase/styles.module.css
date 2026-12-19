@@ -252,3 +252,27 @@
     padding: 1rem;
   }
 }
+
+/* Vitaliy's hand-drawn scheme (portrait photo), moved from the Vitaliy notes */
+.scheme {
+  margin: 1rem auto 1.5rem;
+  max-width: 30rem;
+  padding: 0.6rem;
+  border: 1px solid var(--spec-border);
+  border-radius: 14px;
+  background: var(--spec-surface);
+}
+
+.scheme img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--spec-border);
+}
+
+.scheme figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--spec-muted);
+}

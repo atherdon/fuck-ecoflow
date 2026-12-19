@@ -140,6 +140,18 @@ Circuits to operate the power bank
 </div>
 </div>
 
+## Vitaliy’s scheme of the charging case {#vitaliy-scheme}
+
+Vitaliy’s hand-drawn scheme of the charging case, moved here from his notes ([Vitaliy notes](./notes/vit-main/readme.md#віталій-25052025)): 220V, 12V and solar inputs feed an MPPT Victron 15/75, then a BMS (active/passive) and the LiFePO4 battery, with 220V Baseus, USB Type-C/A and car-socket outputs.
+
+<figure className={styles.scheme}>
+
+![Vitaliy's hand-drawn scheme: 220v, 12v and Solar inputs to an MPPT Victron 15/75, then BMS (активна/пасивна), then АКБ LiFePO4 50A, with outputs 220v Baseus, USB type C/A and авто розетка](./vitaliy-scheme-1000069925.jpg)
+
+<figcaption>Vitaliy’s hand-drawn scheme of the charging case. Source: [Vitaliy notes, 25/05/2025](./notes/vit-main/readme.md#віталій-25052025).</figcaption>
+
+</figure>
+
 ## The hardware, as built {#the-hardware-as-built}
 
 Photos from the completed cases that follow this idea. See [Completed cases](./Y-completed-cases/readme.md) for every photo.

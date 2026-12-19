@@ -7,7 +7,11 @@ description: Meeting notes from Vitaliy about the charging case.
 
 # Vitaliy notes
 
-Notes filed under Vitaliy. This page combines the two former Vitaliy subpages, [Vitaliy, May 20th](#vitaliy-may-20th) and [Віталій 25/05/2025](#віталій-25052025). The wording of Vitaliy's comments and of Art's reply is unchanged; only headings, separators and callouts were added.
+Two sets of comments from Vitaliy about the charging case, kept on one page: [Vitaliy, May 20th](#vitaliy-may-20th) (a short note on charge control, sockets and protection) and [Віталій 25/05/2025](#віталій-25052025) (his proposed layout of the case, from the charging sources to grounding and size). The wording of Vitaliy's comments and of Art's reply is unchanged; only headings, separators and callouts were added.
+
+:::info[Scheme moved]
+Vitaliy's hand-drawn scheme of the charging case now lives on the [Specification only (May 22th)](../../specification-only.md#vitaliy-scheme) page.
+:::
 
 ## Contents
 
@@ -32,7 +36,7 @@ Notes filed under Vitaliy. This page combines the two former Vitaliy subpages, [
 
 ## Vitaliy, May 20th {#vitaliy-may-20th}
 
-Created: May 20, 2026 10:36 PM
+_Created: May 20, 2026 10:36 PM_
 
 ### Контроль заряду/розряду
 
@@ -52,8 +56,6 @@ Created: May 20, 2026 10:36 PM
 
 :::
 
----
-
 ### Захист
 
 _**Але для цього обовʼязково треба захист, від усього, тим паче що це штука для військових в полях.**_
@@ -64,9 +66,7 @@ _**Але для цього обовʼязково треба захист, ві
 
 ### Схема
 
-![Vitaliy's hand-drawn scheme: 220v, 12v and Solar inputs to an MPPT Victron 15/75, then BMS (активна/пасивна), then АКБ LiFePO4 50A, with outputs 220v Baseus, USB type C/A and авто розетка](./1000069925.jpg)
-
-_Vitaliy's hand-drawn scheme of the charging case._
+_Vitaliy's hand-drawn scheme of the charging case_ — moved to the [Specification only (May 22th)](../../specification-only.md#vitaliy-scheme) page.
 
 _**220 baseus може бути дуууже цикавим приколом тому що нам не потрібно буде збирати до купи кучу усього. закупати, збірати,**_
 
