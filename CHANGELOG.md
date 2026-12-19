@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(antey-energy): remove merge note and one photo, add table of contents [`#221`](https://github.com/atherdon/fuck-ecoflow/pull/221)
 - chore(deps): update dependency prettier to ^3.10.3 [`#211`](https://github.com/atherdon/fuck-ecoflow/pull/211)
 - docs: redesign the bilingual specification-only page [`#220`](https://github.com/atherdon/fuck-ecoflow/pull/220)
 - docs: fix formatting of the charging-station main page [`#219`](https://github.com/atherdon/fuck-ecoflow/pull/219)
@@ -903,6 +904,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`3fadc65`](https://github.com/atherdon/fuck-ecoflow/commit/3fadc65dff8ef2f1a042d7059f84f1a080d8e56c)
 - chore(changelog): regenerate after merged pull request [`28fedb0`](https://github.com/atherdon/fuck-ecoflow/commit/28fedb0a2eab3921c828d28e89dc15d40c259d42)
 - chore(changelog): regenerate after merged pull request [`b7a9780`](https://github.com/atherdon/fuck-ecoflow/commit/b7a97805f23d93dc9148c7d9075563f918777dc4)
 - chore(changelog): regenerate after merged pull request [`4560483`](https://github.com/atherdon/fuck-ecoflow/commit/45604832e4a76557de46181641eb3aa961024426)
