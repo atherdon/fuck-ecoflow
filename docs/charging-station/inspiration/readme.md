@@ -16,6 +16,7 @@ Other builds, reference designs and side projects collected as inspiration for t
 - [Awesome YT tutorial](#awesome-yt-tutorial)
 - [Vadim`s case 22/05/2025](#vadims-case-2)
 - [FLMan](#flman)
+- [Small simple projects](#small-simple-projects)
 - [Links](#links)
 
 ## Links
@@ -154,3 +155,34 @@ Page 1
 ## FLMan {#flman}
 
 xxxx
+
+## Small simple projects {#small-simple-projects}
+
+Small standalone products collected as inspiration. Each screenshot is kept as reference, and the details below are taken only from what is visible in it.
+
+### Zaruba Tech — ZARUBA NL1 net launcher {#zaruba-nl1-net-launcher}
+
+LinkedIn post by Zaruba Tech showing the ZARUBA NL1, a handheld net launcher.
+
+- Post text: "Drones are getting closer to places they shouldn't be, and shooting them down isn't always safe…."
+
+![Screenshot of a Zaruba Tech LinkedIn post showing the ZARUBA NL1 handheld net launcher](./small-simple-projects/zaruba-nl1-net-launcher.jpg)
+
+Related notes: [Drone — Net Launcher](../../01-outsourcing-engineering/drone-net-gun/readme.md).
+
+### Coton Systems — DEFOKI SCOUT {#coton-systems-defoki-scout}
+
+Advertisement by Coton Systems for DEFOKI SCOUT, a mobile video surveillance system (система відеоспостереження).
+
+- Day and thermal cameras (Денна та Тепловізійні камери)
+- Variants: 256 / 384 / 640
+- Sealed housing (Герметичний корпус)
+- Single cable from 25 to 200 m, on a convenient reel (1 кабель від 25 до 200 м, Зручна котушка)
+- Deployment in 2 minutes (Розгортання 2 хвилини)
+- Flexible tripod: mounting on a tree, on the ground, etc. (Гнучка тринога; монтаж на дереві, в землі, і тд.)
+- 7-inch display with brightness adjustment (7-дюймовий дисплей, Налаштування яскравості)
+- Three power options: powerbank, FPV battery, 220V (Павербанк, FPV-батарея, 220В)
+- Connectors: Type-C, XT60, DC 2.5 (Розʼєми: Type-C, XT60, DC 2.5)
+- Autonomy: 24+ hours on a 6S2P pack (Автономність: 24+ год від 6S2P)
+
+![Screenshot of a Coton Systems advertisement for the DEFOKI SCOUT mobile video surveillance system](./small-simple-projects/coton-systems-defoki-scout.jpg)
