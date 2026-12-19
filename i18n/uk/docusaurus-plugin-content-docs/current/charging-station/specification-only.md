@@ -140,6 +140,18 @@ import styles from '@site/src/components/SpecShowcase/styles.module.css';
 </div>
 </div>
 
+## Схема зарядного кейса від Віталія {#vitaliy-scheme}
+
+Намальована від руки схема зарядного кейса від Віталія, перенесена сюди з його нотаток ([Нотатки Віталія](/docs/charging-station/notes/vit-main#віталій-25052025)): входи 220V, 12V і Solar йдуть на MPPT Victron 15/75, далі BMS (активна/пасивна) та АКБ LiFePO4, а на виході — 220V Baseus, USB Type-C/A та автомобільна розетка.
+
+<figure className={styles.scheme}>
+
+![Намальована від руки схема Віталія: входи 220v, 12v і Solar на MPPT Victron 15/75, далі BMS (активна/пасивна), потім АКБ LiFePO4 50A, виходи 220v Baseus, USB type C/A та авто розетка](../../../../../docs/charging-station/vitaliy-scheme-1000069925.jpg)
+
+<figcaption>Намальована від руки схема зарядного кейса від Віталія. Джерело: [Нотатки Віталія, 25/05/2025](/docs/charging-station/notes/vit-main#віталій-25052025).</figcaption>
+
+</figure>
+
 ## Обладнання, як його зібрали {#the-hardware-as-built}
 
 Фото завершених кейсів, зібраних за цією ідеєю. Усі фото — на сторінці [Завершені кейси](/docs/charging-station/Y-completed-cases).
