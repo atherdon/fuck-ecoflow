@@ -411,5 +411,203 @@
   },
   "languageNotice.uk.notTranslated": {
     "message": "Українського перекладу цієї сторінки ще немає, тому показано оригінал."
+  },
+  "homepage.hero.aria": {
+    "message": "Вступ до Fuck Ecoflow"
+  },
+  "homepage.hero.imageAlt": {
+    "message": "Відкритий польовий зарядний кейс на траві поруч із ноутбуком і пультом від дрона"
+  },
+  "homepage.hero.headline": {
+    "message": "Відкрив кришку кейса — і можна працювати."
+  },
+  "homepage.button.specification": {
+    "message": "Тільки специфікація"
+  },
+  "homepage.mission.eyebrow": {
+    "message": "Навіщо це існує"
+  },
+  "homepage.mission.title": {
+    "message": "Створено для польових позицій, а не для віталень."
+  },
+  "homepage.mission.body": {
+    "message": "Куплені волонтерами комерційні зарядні станції дорогі, важкі для перенесення через 17-кілометрову кілзону та складні для евакуації під обстрілом. Коли акумулятори, зарядки, планшети й кабелі зібрані в одному міцному кейсі, розгортання та згортання відбуваються швидше."
+  },
+  "homepage.mission.cta": {
+    "message": "Читати опис проблеми"
+  },
+  "homepage.mission.imageAlt": {
+    "message": "Корпус зарядного кейса та внутрішня металева пластина на робочому столі"
+  },
+  "homepage.explore.eyebrow": {
+    "message": "Почати знайомство"
+  },
+  "homepage.explore.title": {
+    "message": "Документація для тих, хто збирає"
+  },
+  "homepage.explore.body": {
+    "message": "Переходьте одразу до опису проблеми, базової специфікації, готових кейсів або польових порівнянь."
+  },
+  "homepage.explore.startHere.title": {
+    "message": "Почати тут"
+  },
+  "homepage.explore.startHere.desc": {
+    "message": "Що це за проєкт польового зарядного кейса, навіщо він існує та як орієнтуватися на сайті."
+  },
+  "homepage.explore.station.title": {
+    "message": "Зарядна станція"
+  },
+  "homepage.explore.station.desc": {
+    "message": "Головний огляд конструкції, версії, відкриті задачі та робочі інженерні нотатки."
+  },
+  "homepage.explore.spec.title": {
+    "message": "Тільки специфікація"
+  },
+  "homepage.explore.spec.desc": {
+    "message": "Ключові вимоги кейса 02: батарея 60Ah, 3 планшети, кріплення на 10 дюймів, знімний кабель 220В та порти Type-C."
+  },
+  "homepage.explore.cases.title": {
+    "message": "Готові кейси"
+  },
+  "homepage.explore.cases.desc": {
+    "message": "Уже зібрані зразки — Case 0, Case 01, Case 02 та Case 03 — із фото з поля та майстерні."
+  },
+  "homepage.explore.wbVsEcoflow.title": {
+    "message": "White box проти EcoFlow"
+  },
+  "homepage.explore.wbVsEcoflow.desc": {
+    "message": "Польові порівняння саморобного захищеного зарядного кейса з комерційними станціями EcoFlow."
+  },
+  "homepage.explore.team.title": {
+    "message": "Команда й лабораторія"
+  },
+  "homepage.explore.team.desc": {
+    "message": "Люди, партнерські організації та розподілені майстерні, що стоять за проєктом."
+  },
+  "homepage.explore.inspiration.title": {
+    "message": "Натхнення та побічні проєкти"
+  },
+  "homepage.explore.inspiration.desc": {
+    "message": "Розбори Antey Energy, прості польові проєкти та сторонні орієнтири."
+  },
+  "homepage.explore.allPages.title": {
+    "message": "Усі сторінки"
+  },
+  "homepage.explore.allPages.desc": {
+    "message": "Повний перелік усіх сторінок документації англійською та українською."
+  },
+  "homepage.principles.eyebrow": {
+    "message": "Принципи"
+  },
+  "homepage.principles.title": {
+    "message": "До чого прагне кожен польовий кейс"
+  },
+  "homepage.principle.openWork.title": {
+    "message": "Відкрив і працюєш"
+  },
+  "homepage.principle.openWork.text": {
+    "message": "Планшети, батареї й кабелі живуть разом в одному кейсі — відкрив кришку і готово до роботи."
+  },
+  "homepage.principle.evacuate.title": {
+    "message": "Швидша евакуація"
+  },
+  "homepage.principle.evacuate.text": {
+    "message": "Легше заносити на позицію вручну та швидше виносити, коли точку викрито й обстрілюють."
+  },
+  "homepage.principle.repair.title": {
+    "message": "Ремонт у полі"
+  },
+  "homepage.principle.repair.text": {
+    "message": "Стандартні компоненти, знімний кабель 220В і захищені порти, які команди можуть лагодити самі."
+  },
+  "homepage.principle.openDocs.title": {
+    "message": "Відкрита документація"
+  },
+  "homepage.principle.openDocs.text": {
+    "message": "Робочі нотатки, специфікації, готові кейси та висновки у відкритому доступі англійською й українською."
+  },
+  "homepage.platform.eyebrow": {
+    "message": "Архітектура"
+  },
+  "homepage.platform.title": {
+    "message": "Робочий комплект, а не запаяна споживча коробка"
+  },
+  "homepage.platform.body": {
+    "message": "Від першого прототипу Case 0 до готових польових збірок — кожен вузол задокументований, щоб підрозділи й волонтерські майстерні могли його повторити або адаптувати."
+  },
+  "homepage.platform.cases.title": {
+    "message": "Польові зарядні кейси"
+  },
+  "homepage.platform.cases.text": {
+    "message": "Збірки від Case 0 до Case 03 для живлення ноутбуків, пультів і трьох планшетів одночасно."
+  },
+  "homepage.platform.modular.title": {
+    "message": "Модульний підхід white-box"
+  },
+  "homepage.platform.modular.text": {
+    "message": "Окремі акумуляторні збірки, перетворювачі та розподіл живлення, щоб можна було замінити пошкоджений вузол замість усієї станції."
+  },
+  "homepage.platform.companion.title": {
+    "message": "Інші проєкти та 3D-деталі"
+  },
+  "homepage.platform.companion.text": {
+    "message": "Супутні нотатки з аутсорс-інженерії, 3D-кріплень і простих польових інструментів поруч з основною станцією."
+  },
+  "homepage.closing.title": {
+    "message": "Готові зануритися?"
+  },
+  "homepage.closing.body": {
+    "message": "Почніть із головного путівника, перегляньте всі сторінки сайту або перемкніть мову між англійською та українською в меню."
+  },
+  "homepage.closing.cta.start": {
+    "message": "Почати тут"
+  },
+  "homepage.closing.cta.allPages": {
+    "message": "Усі сторінки"
+  },
+  "homepageSearch.label": {
+    "message": "Пошук по документації Fuck Ecoflow"
+  },
+  "homepageSearch.placeholder": {
+    "message": "Пошук кейсів, специфікацій, нотаток про EcoFlow, батарей…"
+  },
+  "homepageSearch.submit": {
+    "message": "Знайти"
+  },
+  "homepageSearch.tryLabel": {
+    "message": "Спробуйте"
+  },
+  "homepageSearch.shortcutHint": {
+    "message": "або натисніть Ctrl/⌘ + K у документації"
+  },
+  "homepageSearch.chip.ecoflow.label": {
+    "message": "EcoFlow"
+  },
+  "homepageSearch.chip.ecoflow.query": {
+    "message": "ecoflow"
+  },
+  "homepageSearch.chip.case02.label": {
+    "message": "Кейс 02"
+  },
+  "homepageSearch.chip.case02.query": {
+    "message": "кейс 02"
+  },
+  "homepageSearch.chip.spec.label": {
+    "message": "Специфікація"
+  },
+  "homepageSearch.chip.spec.query": {
+    "message": "специфікація"
+  },
+  "homepageSearch.chip.antey.label": {
+    "message": "Antey Energy"
+  },
+  "homepageSearch.chip.antey.query": {
+    "message": "antey"
+  },
+  "homepageSearch.chip.battery.label": {
+    "message": "60Ah"
+  },
+  "homepageSearch.chip.battery.query": {
+    "message": "60ah"
   }
 }
