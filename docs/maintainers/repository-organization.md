@@ -13,6 +13,8 @@ That creates three kinds of pressure:
 2. **Build pressure**: Docusaurus has to scan and process a large, inconsistent docs tree before it can publish.
 3. **Server pressure**: large images and videos are shipped as site assets when they are referenced by published docs.
 
+> **Update:** the sidebar is now defined explicitly in `sidebars.js` instead of being generated from the folder tree, so raw folder names no longer decide the navigation. See _Site structure_ in the root README. The points above still describe the docs tree itself.
+
 ## Directory rules
 
 Use these top-level sections for published documentation:

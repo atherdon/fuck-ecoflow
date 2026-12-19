@@ -52,7 +52,6 @@ const files = walkDocs(docsRoot).sort();
 const lines = [
   '---',
   'title: All pages index',
-  'sidebar_label: All pages',
   'sidebar_position: 999',
   '---',
   '',

@@ -1,6 +1,5 @@
 ---
 title: Vitaliy notes
-sidebar_label: Overview
 sidebar_position: 0
 description: Meeting notes from Vitaliy about the charging case.
 ---

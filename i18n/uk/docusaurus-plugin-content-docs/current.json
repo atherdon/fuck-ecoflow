@@ -313,11 +313,11 @@
   },
   "sidebar.tutorialSidebar.category.reports-powerbanks": {
     "message": "Павербанки",
-    "description": "The label for category 'powerbanks' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Powerbanks' in sidebar 'tutorialSidebar'"
   },
   "sidebar.tutorialSidebar.category.wires": {
     "message": "Дроти",
-    "description": "The label for category 'wires' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Wires' in sidebar 'tutorialSidebar'"
   },
   "sidebar.tutorialSidebar.category.3D to print": {
     "message": "3D-друк",
@@ -342,5 +342,217 @@
   "sidebar.tutorialSidebar.category.Maintainers": {
     "message": "Для мейнтейнерів",
     "description": "The label for category 'Maintainers' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Inspiration & side projects": {
+    "message": "Натхнення та побічні проєкти",
+    "description": "The label for category 'Inspiration & side projects' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Notes & brainstorming": {
+    "message": "Нотатки та брейнштормінг",
+    "description": "The label for category 'Notes & brainstorming' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Concept and design": {
+    "message": "Концепція та дизайн",
+    "description": "The label for category 'Concept and design' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Power and charging": {
+    "message": "Живлення та зарядка",
+    "description": "The label for category 'Power and charging' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.People and conversations": {
+    "message": "Люди та розмови",
+    "description": "The label for category 'People and conversations' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Other notes": {
+    "message": "Інші нотатки",
+    "description": "The label for category 'Other notes' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Other projects": {
+    "message": "Інші проєкти",
+    "description": "The label for category 'Other projects' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Team & lab": {
+    "message": "Команда та лабораторія",
+    "description": "The label for category 'Team & lab' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Project records": {
+    "message": "Робочі записи проєкту",
+    "description": "The label for category 'Project records' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.People and groups": {
+    "message": "Люди та групи",
+    "description": "The label for category 'People and groups' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.African guy": {
+    "message": "Африканець",
+    "description": "The label for category 'African guy' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.communication-other-notes": {
+    "message": "Інші нотатки",
+    "description": "The label for category 'Other notes' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Reference": {
+    "message": "Довідка",
+    "description": "The label for category 'Reference' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.doc.General case concept": {
+    "message": "Загальна концепція кейса",
+    "description": "The label for the doc item 'General case concept' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/main-concept/case-general-concept"
+  },
+  "sidebar.tutorialSidebar.doc.Pros and cons": {
+    "message": "Плюси та мінуси",
+    "description": "The label for the doc item 'Pros and cons' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/pros-cons/pros-and-cons"
+  },
+  "sidebar.tutorialSidebar.doc.Case for our work": {
+    "message": "Кейс для нашої роботи",
+    "description": "The label for the doc item 'Case for our work' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/empty-case/case-for-our-work"
+  },
+  "sidebar.tutorialSidebar.doc.False lid": {
+    "message": "Фальш-кришка",
+    "description": "The label for the doc item 'False lid' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/falsh-line/false-lid"
+  },
+  "sidebar.tutorialSidebar.doc.Physicist box tools": {
+    "message": "Інструменти ящика фізика",
+    "description": "The label for the doc item 'Physicist box tools' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/tool-box/physicist-box-tools"
+  },
+  "sidebar.tutorialSidebar.doc.LiFePO4 instead of Li-ion": {
+    "message": "LiFePO4 замість Li-ion",
+    "description": "The label for the doc item 'LiFePO4 instead of Li-ion' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/akb/lifepo4-instead-of-li-ion"
+  },
+  "sidebar.tutorialSidebar.doc.SJ workflow batteries": {
+    "message": "Акумулятори: процес SJ",
+    "description": "The label for the doc item 'SJ workflow batteries' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/batteries/MrS-workflow-batteries"
+  },
+  "sidebar.tutorialSidebar.doc.batteries-notes-batteries2": {
+    "message": "Акумулятори",
+    "description": "The label for the doc item 'Batteries' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/batteries2/Batteries"
+  },
+  "sidebar.tutorialSidebar.doc.Hoverboard batteries": {
+    "message": "Акумулятори з гіроборда",
+    "description": "The label for the doc item 'Hoverboard batteries' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/hoverboard/hoverboard batteries2 "
+  },
+  "sidebar.tutorialSidebar.doc.Charge and discharge control": {
+    "message": "Контроль заряду та розряду",
+    "description": "The label for the doc item 'Charge and discharge control' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/charge-control/charge-discharge-control"
+  },
+  "sidebar.tutorialSidebar.doc.Charging LiPo batteries in the field": {
+    "message": "Зарядка LiPo-акумуляторів у полі",
+    "description": "The label for the doc item 'Charging LiPo batteries in the field' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/field-charging/charging-lipo-batteries-in-the-field-for-fpv-drone"
+  },
+  "sidebar.tutorialSidebar.doc.Charger for the box": {
+    "message": "Зарядний пристрій для ящика",
+    "description": "The label for the doc item 'Charger for the box' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/charger/Charger for the Box"
+  },
+  "sidebar.tutorialSidebar.doc.Battery charger": {
+    "message": "Зарядний пристрій для АКБ",
+    "description": "The label for the doc item 'Battery charger' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/charger-for-batteries/battery-charger"
+  },
+  "sidebar.tutorialSidebar.doc.QC 3 charging boards": {
+    "message": "Плати зарядки QC 3",
+    "description": "The label for the doc item 'QC 3 charging boards' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/quick-charge-boards/qc3-charging-boards"
+  },
+  "sidebar.tutorialSidebar.doc.Output sockets": {
+    "message": "Вихідні розʼєми",
+    "description": "The label for the doc item 'Output sockets' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/sockets/output-sockets"
+  },
+  "sidebar.tutorialSidebar.doc.DC car inverter": {
+    "message": "Автомобільний DC-інвертор",
+    "description": "The label for the doc item 'DC car inverter' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/dc-car-inventor/DC-Car-Invertor"
+  },
+  "sidebar.tutorialSidebar.doc.Cooling": {
+    "message": "Охолодження",
+    "description": "The label for the doc item 'Cooling' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/cooling/cooling"
+  },
+  "sidebar.tutorialSidebar.doc.Solar addon (low level)": {
+    "message": "Сонячний модуль (низький рівень)",
+    "description": "The label for the doc item 'Solar addon (low level)' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/solar-addon/ExportBlock-29eb8653-2184-4544-a8cd-9937f68f2b95-Part-1/Solar addon - Low Level 2282d71d80698035a13cc489b5f9d43e"
+  },
+  "sidebar.tutorialSidebar.doc.Vadim, 25.04.25": {
+    "message": "Вадим, 25.04.25",
+    "description": "The label for the doc item 'Vadim, 25.04.25' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/vadim/vadim-25-04-25"
+  },
+  "sidebar.tutorialSidebar.doc.Vitaliy notes": {
+    "message": "Нотатки Віталія",
+    "description": "The label for the doc item 'Vitaliy notes' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/vit-main/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Filin": {
+    "message": "Філін",
+    "description": "The label for the doc item 'Filin' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/filin/Filin "
+  },
+  "sidebar.tutorialSidebar.doc.Competitors": {
+    "message": "Конкуренти",
+    "description": "The label for the doc item 'Competitors' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/competitors/Competitors "
+  },
+  "sidebar.tutorialSidebar.doc.Inverters for different use cases": {
+    "message": "Інвертори для різних сценаріїв",
+    "description": "The label for the doc item 'Inverters for different use cases' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/inventors/Inventors For Different Use Cases"
+  },
+  "sidebar.tutorialSidebar.doc.GitShop": {
+    "message": "GitShop",
+    "description": "The label for the doc item 'GitShop' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/gitshop/GitShop"
+  },
+  "sidebar.tutorialSidebar.doc.outsourcing-powerbank": {
+    "message": "Павербанк",
+    "description": "The label for the doc item 'Powerbank' in sidebar 'tutorialSidebar', linking to the doc outsourcing-engineering/powerbank/reamd"
+  },
+  "sidebar.tutorialSidebar.doc.Partners and members": {
+    "message": "Партнери та учасники",
+    "description": "The label for the doc item 'Partners and members' in sidebar 'tutorialSidebar', linking to the doc team/partners-and-members"
+  },
+  "sidebar.tutorialSidebar.doc.Our lab": {
+    "message": "Наша лабораторія",
+    "description": "The label for the doc item 'Our lab' in sidebar 'tutorialSidebar', linking to the doc team/our-lab/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Communication links": {
+    "message": "Посилання для комунікації",
+    "description": "The label for the doc item 'Communication links' in sidebar 'tutorialSidebar', linking to the doc communication/intro"
+  },
+  "sidebar.tutorialSidebar.doc.List to give away": {
+    "message": "Список для роздачі",
+    "description": "The label for the doc item 'List to give away' in sidebar 'tutorialSidebar', linking to the doc communication/list-to-give-away"
+  },
+  "sidebar.tutorialSidebar.doc.Offer to physicist": {
+    "message": "Пропозиція фізику",
+    "description": "The label for the doc item 'Offer to physicist' in sidebar 'tutorialSidebar', linking to the doc communication/Starting-Physicist-to-shine/Offer to physicist"
+  },
+  "sidebar.tutorialSidebar.doc.Lighthouse / delivery notes": {
+    "message": "Lighthouse / нотатки про доставку",
+    "description": "The label for the doc item 'Lighthouse / delivery notes' in sidebar 'tutorialSidebar', linking to the doc communication/lighthouse/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Email workflow: HackerNoon to LLazyEmail": {
+    "message": "Процес email: від HackerNoon до LLazyEmail",
+    "description": "The label for the doc item 'Email workflow: HackerNoon to LLazyEmail' in sidebar 'tutorialSidebar', linking to the doc communication/newsletters/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Mavic box order, April 10th": {
+    "message": "Замовлення Mavic box, 10 квітня",
+    "description": "The label for the doc item 'Mavic box order, April 10th' in sidebar 'tutorialSidebar', linking to the doc orders/MAVIC-BOX-April-10th"
+  },
+  "sidebar.tutorialSidebar.doc.Order 1: devices to purchase from Alibaba": {
+    "message": "Замовлення 1: пристрої для закупівлі на Alibaba",
+    "description": "The label for the doc item 'Order 1: devices to purchase from Alibaba' in sidebar 'tutorialSidebar', linking to the doc orders/order-1/devices-to-purchase-from-alibaba"
+  },
+  "sidebar.tutorialSidebar.doc.Owl supply list, 2025-06-01": {
+    "message": "Список постачання Owl, 2025-06-01",
+    "description": "The label for the doc item 'Owl supply list, 2025-06-01' in sidebar 'tutorialSidebar', linking to the doc orders/owl-supply-list-2025-06-01"
+  },
+  "sidebar.tutorialSidebar.doc.Orders / notes": {
+    "message": "Замовлення / нотатки",
+    "description": "The label for the doc item 'Orders / notes' in sidebar 'tutorialSidebar', linking to the doc orders/something"
+  },
+  "sidebar.tutorialSidebar.doc.Needed for purchase": {
+    "message": "Необхідне для закупівлі",
+    "description": "The label for the doc item 'Needed for purchase' in sidebar 'tutorialSidebar', linking to the doc orders/we-need-it"
+  },
+  "sidebar.tutorialSidebar.doc.glossary": {
+    "message": "Глосарій",
+    "description": "The label for the doc item 'Glossary' in sidebar 'tutorialSidebar', linking to the doc glossary"
+  },
+  "sidebar.tutorialSidebar.doc.feedback": {
+    "message": "Зворотний звʼязок",
+    "description": "The label for the doc item 'Feedback' in sidebar 'tutorialSidebar', linking to the doc feedback"
+  },
+  "sidebar.tutorialSidebar.doc.all-pages": {
+    "message": "Усі сторінки",
+    "description": "The label for the doc item 'All pages' in sidebar 'tutorialSidebar', linking to the doc pages-index"
   }
 }

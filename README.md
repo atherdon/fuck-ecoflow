@@ -106,3 +106,21 @@ Workflows in `.github/workflows/` call reusable workflows from [`LLazyEmail/docu
 Auto-rebase ends with an overview table in the run summary (one row per PR, with a *Checks not green* column). Failing check names need the `AUTO_REBASE_TOKEN` secret (a personal access token that can read checks); without it the workflow uses GitHub's "unstable" merge state.
 
 `CHANGELOG.md` and `docs/pages-index.md` are generated; don't edit them by hand.
+
+## Site structure
+
+The sidebar is defined explicitly in [`sidebars.js`](./sidebars.js) (it is no longer generated from the folder tree), so readers get one clear order. Files and URLs are unchanged; only the order, grouping, and labels in the sidebar differ.
+
+| Sidebar group | What is inside |
+| --- | --- |
+| Start here, How to read this site | Entry pages |
+| Problem | Problem overview, Problem statement, Situation |
+| Charging station | Overview, Specification only, Versions, Completed cases, White box vs EcoFlow, Tasks, Inspiration & side projects, **Notes & brainstorming** (Information & notes, grouped into Concept and design / Power and charging / People and conversations / Other notes, plus Unfinished notes) |
+| Other projects | Outsourcing engineering, 3D to print |
+| Team & lab | Team overview, Partners and members, Our lab, Veteran business concept |
+| Project records | Communication (People and groups / Other notes), Reports, Orders |
+| Reference | Glossary, Feedback, All pages, Maintainers |
+
+The top menu follows the same order (Start here, Problem, Charging station, Team & lab, All pages), and the footer adds a **Project records** column. Ukrainian labels for the new groups and renamed entries are in `i18n/uk/docusaurus-plugin-content-docs/current.json`, `navbar.json`, and `footer.json`.
+
+When you add a page, add it to `sidebars.js` as well: a doc that is not listed there still builds, but it does not appear in the sidebar. A doc's own `sidebar_label` in front matter wins over a label set in `sidebars.js`. A category that links to its folder's landing page lists its children explicitly, so the landing page is not repeated as a child entry.

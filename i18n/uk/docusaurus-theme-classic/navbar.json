@@ -22,5 +22,17 @@
   "item.label.GitHub": {
     "message": "GitHub",
     "description": "Navbar item with label GitHub"
+  },
+  "item.label.Start here": {
+    "message": "Почати тут",
+    "description": "Navbar item with label Start here"
+  },
+  "item.label.Team & lab": {
+    "message": "Команда та лабораторія",
+    "description": "Navbar item with label Team & lab"
+  },
+  "item.label.All pages": {
+    "message": "Усі сторінки",
+    "description": "Navbar item with label All pages"
   }
 }
