@@ -29,3 +29,179 @@
   --ifm-color-primary-lightest: #eafdf5;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* Intro landing page (docs/intro and its Ukrainian translation).
+   Plain HTML/MDX blocks styled with Infima variables, so light and dark
+   mode both follow the site theme. */
+.intro-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  margin: 0.5rem 0 2rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 12px;
+  background: var(--ifm-background-surface-color);
+}
+
+.intro-hero__text > p:not(.intro-hero__eyebrow):not(.intro-hero__published) {
+  font-size: 1.05rem;
+}
+
+.intro-hero__eyebrow {
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary);
+}
+
+.intro-hero__published {
+  margin: 1rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+  overflow-wrap: anywhere;
+}
+
+.intro-hero__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.intro-hero__caption {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.intro-actions p {
+  display: contents;
+}
+
+.intro-actions a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--ifm-color-primary);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ifm-color-primary);
+}
+
+.intro-actions a {
+  color: var(--ifm-color-primary);
+}
+
+.intro-actions p:first-child a {
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+
+.intro-actions a:hover {
+  text-decoration: none;
+  background: var(--ifm-color-primary-lightest);
+  color: var(--ifm-color-emphasis-900);
+}
+
+.intro-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 0.9rem;
+  margin: 0.75rem 0 1.75rem;
+}
+
+.intro-card {
+  min-width: 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 10px;
+  background: var(--ifm-card-background-color);
+  overflow-wrap: anywhere;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.intro-card:hover,
+.intro-card:focus-within {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.intro-card > p {
+  margin-bottom: 0.4rem;
+}
+
+.intro-card > p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown .intro-actions a {
+  color: var(--ifm-color-primary);
+}
+
+.markdown .intro-actions p:first-child a {
+  color: #fff;
+}
+
+.markdown .intro-actions a:hover {
+  color: var(--ifm-color-emphasis-900);
+}
+
+.intro-card__title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.intro-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  vertical-align: middle;
+}
+
+@media (max-width: 996px) {
+  .intro-hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1rem;
+  }
+
+  .intro-hero__media {
+    order: -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-actions a {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+}
+
+/* Dark mode: the primary colour is a light green, so filled buttons and
+   step numbers use dark text for contrast. */
+[data-theme='dark'] .intro-actions p:first-child a,
+[data-theme='dark'] .markdown .intro-actions p:first-child a,
+[data-theme='dark'] .intro-step {
+  color: #1b1b1d;
+}
