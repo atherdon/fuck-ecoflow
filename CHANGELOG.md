@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs: make the problem statement page easier to read (EN + UK) [`#218`](https://github.com/atherdon/fuck-ecoflow/pull/218)
+- docs: format Vitaliy notes and merge both subpages into one page [`#217`](https://github.com/atherdon/fuck-ecoflow/pull/217)
 - docs: redesign the bilingual Start here (intro) landing page [`#216`](https://github.com/atherdon/fuck-ecoflow/pull/216)
 - docs: make the smart-people chat page readable on mobile and illustrate its links [`#215`](https://github.com/atherdon/fuck-ecoflow/pull/215)
 - docs: organize unfinished charging-station notes as a brainstorming page [`#214`](https://github.com/atherdon/fuck-ecoflow/pull/214)
@@ -408,6 +410,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ;;; [`5208382`](https://github.com/atherdon/fuck-ecoflow/commit/520838221f918689eee243b123fb4b49e3318ade)
 - 111 [`3bd121a`](https://github.com/atherdon/fuck-ecoflow/commit/3bd121ad5b51861a51add16017a2e1c60cfa5037)
 - Add files via upload [`8f502a0`](https://github.com/atherdon/fuck-ecoflow/commit/8f502a0b386d0c55482a6465840b4ac9d111eb85)
+- docs: make the problem statement easier to scan in EN and UK [`a0b4797`](https://github.com/atherdon/fuck-ecoflow/commit/a0b4797f57f80fb7a64533de0057a8f314684b3e)
 - docs(reports): split progress-cases into English and Ukrainian pages [`007406a`](https://github.com/atherdon/fuck-ecoflow/commit/007406a4a8940ae4d876991cb5ed87b4534ea9ff)
 - Add repository organization guide [`11f3b63`](https://github.com/atherdon/fuck-ecoflow/commit/11f3b63b7fc85260d0733e463b306ee3bb8ced0f)
 - Create readme.md [`29bce11`](https://github.com/atherdon/fuck-ecoflow/commit/29bce118368a1d11095e0818d6c19249889fdd4b)
@@ -804,6 +807,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Create star.md [`d9dc0d8`](https://github.com/atherdon/fuck-ecoflow/commit/d9dc0d885c679827c1d7d9993dce608933b129a0)
 - Update cut-the-corners.md [`877af62`](https://github.com/atherdon/fuck-ecoflow/commit/877af6245be957b0122753f052890498aa431b42)
 - Update ai-is-stupid.md [`5046fae`](https://github.com/atherdon/fuck-ecoflow/commit/5046faeb98f64ac041ec2574035fb553ce045669)
+- chore(changelog): regenerate after merged pull request [`036494a`](https://github.com/atherdon/fuck-ecoflow/commit/036494afa3c8770009507296391e4e329aed79b3)
 - docs(antey-energy): remove the broken [done] Notion links [`85dcd5e`](https://github.com/atherdon/fuck-ecoflow/commit/85dcd5e760b22595296cb86293052a5738517d90)
 - chore(changelog): regenerate after merged pull request [`cb77a8a`](https://github.com/atherdon/fuck-ecoflow/commit/cb77a8a7d296ff44cac48e5520c6be7d92ec9906)
 - Update unfinished-unsorted-tasks.md [`5179580`](https://github.com/atherdon/fuck-ecoflow/commit/517958012d9d20a88e3f6e9b818c49a76140ea4d)
