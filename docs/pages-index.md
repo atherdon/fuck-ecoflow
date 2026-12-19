@@ -53,6 +53,7 @@ sidebar_position: 999
 | `charging-station/Y-completed-cases/03-number-three/readme.md` | Case 03 — Number Three |
 | `charging-station/Y-completed-cases/case-0/readme.md` | Case 0 |
 | `charging-station/Y-completed-cases/readme.md` | Completed cases |
+| `charging-station/inspiration/antey-energy/readme.md` | Antey Energy |
 | `charging-station/inspiration/florida-man/readme.md` | Florida Man |
 | `charging-station/inspiration/outsourcing-engineering-charging-station/readme.md` | Charging Station |
 | `charging-station/inspiration/readme.md` | Inspiration & side projects |
