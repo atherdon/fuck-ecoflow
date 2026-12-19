@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- chore(deps): update dependency prettier to ^3.10.3 [`#211`](https://github.com/atherdon/fuck-ecoflow/pull/211)
 - docs: redesign the bilingual specification-only page [`#220`](https://github.com/atherdon/fuck-ecoflow/pull/220)
 - docs: fix formatting of the charging-station main page [`#219`](https://github.com/atherdon/fuck-ecoflow/pull/219)
 - docs: make the problem statement page easier to read (EN + UK) [`#218`](https://github.com/atherdon/fuck-ecoflow/pull/218)
@@ -850,6 +851,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`4a1ae59`](https://github.com/atherdon/fuck-ecoflow/commit/4a1ae592e2310989667de3a98fee2d0eb9fbe1cc)
 - chore(changelog): regenerate after merged pull request [`d55bd49`](https://github.com/atherdon/fuck-ecoflow/commit/d55bd4903707e79555a04a1ac532a67351f06b9a)
 - chore(changelog): regenerate after merged pull request [`d04fb15`](https://github.com/atherdon/fuck-ecoflow/commit/d04fb153b8b957c3bc1ca65cc4effe87d910d577)
 - chore(changelog): regenerate after merged pull request [`269057a`](https://github.com/atherdon/fuck-ecoflow/commit/269057ab45f1ebc4f5fd174183cc61ad0eafbe31)
