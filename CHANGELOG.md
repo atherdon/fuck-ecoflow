@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs: put all Antey Energy content on one page [`#213`](https://github.com/atherdon/fuck-ecoflow/pull/213)
 - chore(deps): update node.js to v26.15.0 [`#212`](https://github.com/atherdon/fuck-ecoflow/pull/212)
 - fix(docs-index): trim titles so pages-index satisfies MD060 [`#210`](https://github.com/atherdon/fuck-ecoflow/pull/210)
 - chore(deps): update dependency sharp to ^0.35.6 [`#204`](https://github.com/atherdon/fuck-ecoflow/pull/204)
@@ -798,6 +799,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Create star.md [`d9dc0d8`](https://github.com/atherdon/fuck-ecoflow/commit/d9dc0d885c679827c1d7d9993dce608933b129a0)
 - Update cut-the-corners.md [`877af62`](https://github.com/atherdon/fuck-ecoflow/commit/877af6245be957b0122753f052890498aa431b42)
 - Update ai-is-stupid.md [`5046fae`](https://github.com/atherdon/fuck-ecoflow/commit/5046faeb98f64ac041ec2574035fb553ce045669)
+- docs(antey-energy): remove the broken [done] Notion links [`85dcd5e`](https://github.com/atherdon/fuck-ecoflow/commit/85dcd5e760b22595296cb86293052a5738517d90)
 - chore(changelog): regenerate after merged pull request [`cb77a8a`](https://github.com/atherdon/fuck-ecoflow/commit/cb77a8a7d296ff44cac48e5520c6be7d92ec9906)
 - Update unfinished-unsorted-tasks.md [`5179580`](https://github.com/atherdon/fuck-ecoflow/commit/517958012d9d20a88e3f6e9b818c49a76140ea4d)
 - chore(changelog): regenerate after merged pull request [`06cebad`](https://github.com/atherdon/fuck-ecoflow/commit/06cebad2a1f295a7d81f59ed01a336089cfe435c)
@@ -882,6 +884,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`28fedb0`](https://github.com/atherdon/fuck-ecoflow/commit/28fedb0a2eab3921c828d28e89dc15d40c259d42)
 - chore(changelog): regenerate after merged pull request [`b7a9780`](https://github.com/atherdon/fuck-ecoflow/commit/b7a97805f23d93dc9148c7d9075563f918777dc4)
 - chore(changelog): regenerate after merged pull request [`4560483`](https://github.com/atherdon/fuck-ecoflow/commit/45604832e4a76557de46181641eb3aa961024426)
 - chore(changelog): regenerate after merged pull request [`12ce1cd`](https://github.com/atherdon/fuck-ecoflow/commit/12ce1cdca4b8e6b814fd11b23f249beb606fd86c)
