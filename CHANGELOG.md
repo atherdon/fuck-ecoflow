@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs: redesign the bilingual Start here (intro) landing page [`#216`](https://github.com/atherdon/fuck-ecoflow/pull/216)
+- docs: make the smart-people chat page readable on mobile and illustrate its links [`#215`](https://github.com/atherdon/fuck-ecoflow/pull/215)
 - docs: organize unfinished charging-station notes as a brainstorming page [`#214`](https://github.com/atherdon/fuck-ecoflow/pull/214)
 - docs: put all Antey Energy content on one page [`#213`](https://github.com/atherdon/fuck-ecoflow/pull/213)
 - chore(deps): update node.js to v26.15.0 [`#212`](https://github.com/atherdon/fuck-ecoflow/pull/212)
@@ -261,6 +263,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(docs-index): regenerate all-pages markdown list [`b8a76ba`](https://github.com/atherdon/fuck-ecoflow/commit/b8a76baa96cf07dc1a6c9e1370dd5b262416241d)
 - 888 [`184ffc9`](https://github.com/atherdon/fuck-ecoflow/commit/184ffc9cf7947334fbd110890dcc30a28f2ab2ca)
 - 333 [`3259141`](https://github.com/atherdon/fuck-ecoflow/commit/3259141bfb57b348017de26e64174d791ed3605f)
+- docs(charging-station): make the smart-people chat readable on mobile and illustrate its links [`16f8ce0`](https://github.com/atherdon/fuck-ecoflow/commit/16f8ce0edcbe54f2b2ec5b1be1bf932a2193499f)
 - docs(charging-station): physicist page as landing, versions second, inspiration as side projects [`6daaca1`](https://github.com/atherdon/fuck-ecoflow/commit/6daaca106587d71b81a0a1d3e1dd0e6e04512b5f)
 - Add files via upload [`6f9b052`](https://github.com/atherdon/fuck-ecoflow/commit/6f9b052f41ecd2bc5c280f129421e6558e19ddc2)
 - chore(docs-index): regenerate all-pages markdown list [`b4c13e8`](https://github.com/atherdon/fuck-ecoflow/commit/b4c13e8522c77d5b47047c5cb6955d056619636a)
@@ -838,6 +841,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`d04fb15`](https://github.com/atherdon/fuck-ecoflow/commit/d04fb153b8b957c3bc1ca65cc4effe87d910d577)
 - chore(changelog): regenerate after merged pull request [`269057a`](https://github.com/atherdon/fuck-ecoflow/commit/269057ab45f1ebc4f5fd174183cc61ad0eafbe31)
 - chore(changelog): regenerate after merged pull request [`be1a0af`](https://github.com/atherdon/fuck-ecoflow/commit/be1a0af19cf54e29acbbb99ae9a0c58c15f8038c)
 - chore(changelog): regenerate after merged pull request [`4712244`](https://github.com/atherdon/fuck-ecoflow/commit/4712244a54afa97471111591633dab0619a781ce)
