@@ -62,6 +62,10 @@ Photos from completed case 01.
 
 ![Case 01, photo 21](/img/y-completed-cases/01/01-img24.jpg)
 
+![Case 01 battery pack on the workbench: green cells with copper interconnects, BMS board on top, DC-DC converter in front, and a multimeter reading 42.4 V](/img/y-completed-cases/01/battery-pack-bench-42v.jpg)
+
+![Case 01 battery pack wrapped in Ukrposhta cardboard insulation and black tape, with red and black power leads coming out](/img/y-completed-cases/01/battery-pack-insulated-wrap.jpg)
+
 ### Files not displayed
 
 The following 3 source file(s) were moved and renamed, but could not be decoded as images, so they are linked instead of embedded:
