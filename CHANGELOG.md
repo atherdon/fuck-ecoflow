@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs: redesign the bilingual specification-only page [`#220`](https://github.com/atherdon/fuck-ecoflow/pull/220)
 - docs: fix formatting of the charging-station main page [`#219`](https://github.com/atherdon/fuck-ecoflow/pull/219)
 - docs: make the problem statement page easier to read (EN + UK) [`#218`](https://github.com/atherdon/fuck-ecoflow/pull/218)
 - docs: format Vitaliy notes and merge both subpages into one page [`#217`](https://github.com/atherdon/fuck-ecoflow/pull/217)
@@ -245,6 +246,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add files via upload [`05028d1`](https://github.com/atherdon/fuck-ecoflow/commit/05028d1932773efab1c835424ec9a8dd58561758)
 - Add files via upload [`de1391e`](https://github.com/atherdon/fuck-ecoflow/commit/de1391eab2732d963efb6841371c51231f4c3963)
 - Reorganize docs and optimize media [`81133b0`](https://github.com/atherdon/fuck-ecoflow/commit/81133b04b7e46cb92970011405e2a12ea718294b)
+- docs(charging-station): redesign the specification-only page in EN and UK [`c29a28b`](https://github.com/atherdon/fuck-ecoflow/commit/c29a28bd4cef91baeebb1eebec4fbce9a940406d)
 - docs: remove the AssemBLYA section and keep its images [`e2facb9`](https://github.com/atherdon/fuck-ecoflow/commit/e2facb9c5b6bdc50811d959c3d126446ff1ea9d7)
 - feat(i18n): translate UI strings into Ukrainian [`96c5aa3`](https://github.com/atherdon/fuck-ecoflow/commit/96c5aa3d2c59c34fbeb1cc43c7d2456dedcab94c)
 - Add docs media optimization tooling [`8f0d4d9`](https://github.com/atherdon/fuck-ecoflow/commit/8f0d4d9473829af5a1cd85c643aefa0ff880fa11)
@@ -848,6 +850,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`d55bd49`](https://github.com/atherdon/fuck-ecoflow/commit/d55bd4903707e79555a04a1ac532a67351f06b9a)
 - chore(changelog): regenerate after merged pull request [`d04fb15`](https://github.com/atherdon/fuck-ecoflow/commit/d04fb153b8b957c3bc1ca65cc4effe87d910d577)
 - chore(changelog): regenerate after merged pull request [`269057a`](https://github.com/atherdon/fuck-ecoflow/commit/269057ab45f1ebc4f5fd174183cc61ad0eafbe31)
 - chore(changelog): regenerate after merged pull request [`be1a0af`](https://github.com/atherdon/fuck-ecoflow/commit/be1a0af19cf54e29acbbb99ae9a0c58c15f8038c)
