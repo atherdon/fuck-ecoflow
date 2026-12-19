@@ -12,6 +12,22 @@ import {
 import { i18nStatusPlugin } from './plugins/i18n-status.mjs';
 
 const manualRedirects = [
+  // Vitaliy notes: the May 20th and 25/05/2025 subpages were merged into the
+  // vit-main index page (one page for both sets of Vitaliy's comments).
+  {
+    to: '/docs/charging-station/notes/vit-main#vitaliy-may-20th',
+    from: [
+      '/docs/charging-station/information/vit-main/vitaliy-2/vitaliy-may-20th',
+      '/docs/charging-station/notes/vit-main/vitaliy-2/vitaliy-may-20th',
+    ],
+  },
+  {
+    to: '/docs/charging-station/notes/vit-main#віталій-25052025',
+    from: [
+      '/docs/charging-station/information/vit-main/vitaliy/віталій-25-05-2025',
+      '/docs/charging-station/notes/vit-main/vitaliy/vitaliy-2025-05-25',
+    ],
+  },
   {
     to: '/docs/charging-station/notes/grants',
     from: ['/docs/charging-station/notes/grants/grant-vadim/Grants'],
@@ -57,10 +73,7 @@ const manualRedirects = [
   },
   {
     to: '/docs/reports',
-    from: [
-      '/docs/reports/nl-wires',
-      '/docs/reports/nl-wires/readme',
-    ],
+    from: ['/docs/reports/nl-wires', '/docs/reports/nl-wires/readme'],
   },
   {
     to: '/docs/team/our-lab',
