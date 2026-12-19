@@ -81,6 +81,7 @@ function getChangedDocsPaths(baseRef, headRef) {
   const output = git([
     'diff',
     '--name-status',
+    '-z',
     '--diff-filter=ACR',
     '--find-renames',
     `${baseRef}...${headRef}`,
@@ -88,17 +89,22 @@ function getChangedDocsPaths(baseRef, headRef) {
     DOCS_ROOT,
   ]);
 
-  return output
-    .split('\n')
-    .filter(Boolean)
-    .map((line) => {
-      const [status, firstPath, secondPath] = line.split('\t');
-      return status.startsWith('R') || status.startsWith('C')
-        ? secondPath
-        : firstPath;
-    })
-    .filter(Boolean)
-    .sort();
+  // -z output: NUL-separated records, paths are never quoted or escaped
+  // (without it git C-quotes non-ASCII paths, e.g. "docs/\320\262...").
+  // Renames/copies: status, old path, new path; others: status, path.
+  const fields = output.split('\0');
+  const paths = [];
+  for (let index = 0; index < fields.length; ) {
+    const status = fields[index];
+    if (!status) {
+      break;
+    }
+    const renamed = status.startsWith('R') || status.startsWith('C');
+    paths.push(renamed ? fields[index + 2] : fields[index + 1]);
+    index += renamed ? 3 : 2;
+  }
+
+  return paths.filter(Boolean).sort();
 }
 
 function checkFileName(filePath, violations) {
