@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(nav): restructure sidebar, navbar and footer for a clearer reading order (EN + UK) [`#223`](https://github.com/atherdon/fuck-ecoflow/pull/223)
+- docs: polish Vitaliy notes and move his scheme to specification-only [`#222`](https://github.com/atherdon/fuck-ecoflow/pull/222)
 - docs(antey-energy): remove merge note and one photo, add table of contents [`#221`](https://github.com/atherdon/fuck-ecoflow/pull/221)
 - chore(deps): update dependency prettier to ^3.10.3 [`#211`](https://github.com/atherdon/fuck-ecoflow/pull/211)
 - docs: redesign the bilingual specification-only page [`#220`](https://github.com/atherdon/fuck-ecoflow/pull/220)
@@ -250,6 +252,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Reorganize docs and optimize media [`81133b0`](https://github.com/atherdon/fuck-ecoflow/commit/81133b04b7e46cb92970011405e2a12ea718294b)
 - docs(charging-station): redesign the specification-only page in EN and UK [`c29a28b`](https://github.com/atherdon/fuck-ecoflow/commit/c29a28bd4cef91baeebb1eebec4fbce9a940406d)
 - docs: remove the AssemBLYA section and keep its images [`e2facb9`](https://github.com/atherdon/fuck-ecoflow/commit/e2facb9c5b6bdc50811d959c3d126446ff1ea9d7)
+- docs(nav): restructure the sidebar, navbar and footer for a clearer reading order [`014ae66`](https://github.com/atherdon/fuck-ecoflow/commit/014ae6617fe6f28536e95abb40e6bbf9740d8e0b)
 - feat(i18n): translate UI strings into Ukrainian [`96c5aa3`](https://github.com/atherdon/fuck-ecoflow/commit/96c5aa3d2c59c34fbeb1cc43c7d2456dedcab94c)
 - Add docs media optimization tooling [`8f0d4d9`](https://github.com/atherdon/fuck-ecoflow/commit/8f0d4d9473829af5a1cd85c643aefa0ff880fa11)
 - 3333 [`fe618eb`](https://github.com/atherdon/fuck-ecoflow/commit/fe618eb23e3fcf0c8863f42fe70629f0be5c3710)
@@ -430,6 +433,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 111 [`b6897ed`](https://github.com/atherdon/fuck-ecoflow/commit/b6897ed58ce80aace6be0c52a6b87a73c382564d)
 - chore(docs-index): regenerate all-pages markdown list [`700f664`](https://github.com/atherdon/fuck-ecoflow/commit/700f664b5b39ff221bb8a638ad7447c573cb7cca)
 - 111 [`65072a6`](https://github.com/atherdon/fuck-ecoflow/commit/65072a67fa0b776ef4b4cc7eb5e5ee1cda522d60)
+- docs(charging-station): polish Vitaliy notes and move his scheme to specification-only [`d61acec`](https://github.com/atherdon/fuck-ecoflow/commit/d61acec2ec9ae620d18bbb980d2a4129411285fe)
 - 3333 [`82a4189`](https://github.com/atherdon/fuck-ecoflow/commit/82a41898a22d204f15f1ebfee23bdbda84144067)
 - 123 [`acf519d`](https://github.com/atherdon/fuck-ecoflow/commit/acf519daa7b517b5b72f312f7fca529e723017fb)
 - 111 [`511be20`](https://github.com/atherdon/fuck-ecoflow/commit/511be20fc3d6e6d31a6c51215120870d9c751b5a)
@@ -904,6 +908,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`02d138f`](https://github.com/atherdon/fuck-ecoflow/commit/02d138fe5d48c1645b1be753c3e565958c24dced)
 - chore(changelog): regenerate after merged pull request [`3fadc65`](https://github.com/atherdon/fuck-ecoflow/commit/3fadc65dff8ef2f1a042d7059f84f1a080d8e56c)
 - chore(changelog): regenerate after merged pull request [`28fedb0`](https://github.com/atherdon/fuck-ecoflow/commit/28fedb0a2eab3921c828d28e89dc15d40c259d42)
 - chore(changelog): regenerate after merged pull request [`b7a9780`](https://github.com/atherdon/fuck-ecoflow/commit/b7a97805f23d93dc9148c7d9075563f918777dc4)
