@@ -9,9 +9,7 @@ Other builds, reference designs and side projects collected as inspiration for t
 
 ## Contents
 
-- [Antey Energy Charging Station](#antey-energy-charging-station)
-- [Antey Energy Specification](#antey-energy-specification)
-- [Antey Energy 2](#antey-energy-2)
+- [Antey Energy](./antey-energy/readme.md)
 - [FPV charger Box Inspiration](#fpv-charger-box-inspiration)
 - [Inspiration - Hystrix F5 box only](#inspiration-hystrix-f5-box-only)
 - [Як роблять Інші та не заморачиваються](#як-роблять-інші-та-не-заморачиваються)
@@ -26,67 +24,11 @@ https://github.com/ExperimentalDesignBureau-1571/fpv-ground-control-station
 
 https://www.youtube.com/watch?v=9ohl-sQVgZU
 
-## Antey Energy Charging Station {#antey-energy-charging-station}
+## Antey Energy {#antey-energy}
 
-Created: April 1, 2026 9:36 AM
+<span id="antey-energy-charging-station"></span><span id="antey-energy-specification"></span><span id="antey-energy-2"></span>
 
-[[done]Antey Energy Specification](https://app.notion.com/p/done-Antey-Energy-Specification-21d2d71d8069819e81a7c403b931c01e?pvs=21)
-
-[[done]Antey Energy 2](https://app.notion.com/p/done-Antey-Energy-2-21d2d71d8069811cae0cc1345106ca3d?pvs=21)
-
-![Antey Energy charging station, photo 1](./antey-energy/signal-2025-06-23-23-49-45-956-1.jpg)
-
-![Antey Energy charging station, photo 2](./antey-energy/signal-2025-06-23-23-49-45-956.jpg)
-
-![Antey Energy charging station, photo 3](./antey-energy/signal-2025-06-23-23-49-45-956-2.jpg)
-
-![Antey Energy charging station, photo 4](./antey-energy/signal-2025-06-23-23-49-45-956-3.jpg)
-
-![Antey Energy charging station, photo 5](./antey-energy/signal-2025-06-23-23-49-45-956-4.jpg)
-
-![Antey Energy charging station, photo 6](./antey-energy/signal-2025-09-29-07-05-21-801.jpg)
-
-![Antey Energy charging station, photo 7](./antey-energy/signal-2025-09-29-07-05-21-801-1.jpg)
-
-![Antey Energy charging station, photo 8](./antey-energy/signal-2025-09-30-15-28-04-261.jpg)
-
-![Antey Energy charging station, photo 9](./antey-energy/signal-2025-09-30-15-28-04-261-1.jpg)
-
-![Antey Energy charging station, photo 10](./antey-energy/signal-2025-09-30-15-28-49-174.jpg)
-
-![Antey Energy charging station, photo 11](./antey-energy/signal-2025-09-30-15-28-49-174-1.jpg)
-
-![Antey Energy charging station, photo 12](./antey-energy/signal-2025-09-30-15-28-49-174-4.jpg)
-
-![Antey Energy charging station, photo 13](./antey-energy/signal-2025-09-30-15-28-49-174-3.jpg)
-
-![Antey Energy charging station, photo 14](./antey-energy/signal-2025-09-30-15-28-49-174-5.jpg)
-
-![Antey Energy charging station, photo 15](./antey-energy/signal-2025-10-04-10-56-04-367.jpg)
-
-![Antey Energy charging station, photo 16](./antey-energy/signal-2025-06-23-23-49-46-088-2.jpg)
-
-![Antey Energy charging station, photo 17](./antey-energy/signal-2025-06-23-23-49-46-202.jpg)
-
-![Antey Energy charging station, photo 18](./antey-energy/signal-2025-06-23-23-49-46-088.jpg)
-
-## Antey Energy Specification {#antey-energy-specification}
-
-![Antey Energy specification, photo 1](./antey-energy/nse-1599373405874014403-1846630280.jpg)
-
-![Antey Energy specification, photo 2](./antey-energy/nse-7515349062794012501-322134717.jpg)
-
-![Antey Energy specification, photo 3](./antey-energy/nse-4095771249396852648-1714883742.jpg)
-
-![Antey Energy specification, photo 4](./antey-energy/nse-4761197912337131234-1966855600.jpg)
-
-## Antey Energy 2 {#antey-energy-2}
-
-![Antey Energy, photo 1](./antey-energy/nse-4139730425181224935-2050489759.jpg)
-
-![Antey Energy, photo 2](./antey-energy/nse-1108504358032933913-524795512.jpg)
-
-![Antey Energy, photo 3](./antey-energy/nse-2164708089492313070-1071871098.jpg)
+The Antey Energy charging station, its specification and additional photos are now on one page: [Antey Energy](./antey-energy/readme.md).
 
 ## FPV charger Box Inspiration {#fpv-charger-box-inspiration}
 
