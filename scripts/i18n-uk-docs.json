@@ -87,6 +87,11 @@
     {
       "page": "communication/potreba/readme.md",
       "from": null
+    },
+    {
+      "page": "charging-station/specification-only.md",
+      "from": null,
+      "status": "draft for review"
     }
   ]
 }
