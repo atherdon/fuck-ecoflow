@@ -37,8 +37,8 @@ Background research, component notes, and conversation records for the charging-
 ## People and conversations
 
 - [Вадим 25.04.25](./vadim/vadim-25-04-25.md)
-- [Віталій 25/05/2025](./vit-main/vitaliy/vitaliy-2025-05-25.md)
-- [Vitaliy, May 20th](./vit-main/vitaliy-2/vitaliy-may-20th.md)
+- [Віталій 25/05/2025](./vit-main/readme.md#віталій-25052025)
+- [Vitaliy, May 20th](./vit-main/readme.md#vitaliy-may-20th)
 - [Filin](./filin/Filin%20.md)
 - [Sj 28.03.26](../inspiration/sj-28-03-26/readme.md)
 - [Grants](./grants/Grants.md)

@@ -88,9 +88,7 @@ sidebar_position: 999
 | `charging-station/notes/tool-box/physicist-box-tools.md` | charging-station/notes/tool-box/physicist-box-tools |
 | `charging-station/notes/vadim/vadim-25-04-25.md` | Вадим 25.04.25 |
 | `charging-station/notes/vit-main/readme.md` | Vitaliy notes |
-| `charging-station/notes/vit-main/vitaliy-2/vitaliy-may-20th.md` | charging-station/notes/vit-main/vitaliy-2/vitaliy-may-20th |
 | `charging-station/notes/vit-main/vitaliy-3/vitaliy-2025-05-25.md` | charging-station/notes/vit-main/vitaliy-3/vitaliy-2025-05-25 |
-| `charging-station/notes/vit-main/vitaliy/vitaliy-2025-05-25.md` | charging-station/notes/vit-main/vitaliy/vitaliy-2025-05-25 |
 | `charging-station/overview/ai-is-stupid.md` | AI is stupid |
 | `charging-station/overview/readme.md` | Overview |
 | `charging-station/proof-of-concept/Case 0 - Proof of concept - S 27 05 25.md` | charging-station/proof-of-concept/Case 0 - Proof of concept - S 27 05 25 |
