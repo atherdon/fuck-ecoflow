@@ -2,7 +2,6 @@
 sidebar_position: 998
 slug: /feedback
 title: Feedback
-sidebar_label: Feedback
 description: How to ask a question, report a problem, or suggest a change to these docs.
 ---
 

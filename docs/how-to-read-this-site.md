@@ -33,6 +33,20 @@ Some pages are in Ukrainian, some in English, and some mix both. Use the languag
 - **Information & notes** (inside Charging station) — background research and conversation records, not the build plan itself
 - **Inspiration & side projects** — reference builds, not the main design
 
+## How the sidebar is organized
+
+The sidebar follows the same reading order as the list above, from the finished material to the working records:
+
+1. **Start here** and **How to read this site**
+2. **Problem** — problem statement and situation
+3. **Charging station**, in this order: Overview, Specification only, Versions, Completed cases, White box vs EcoFlow, Tasks, Inspiration & side projects, and **Notes & brainstorming**. _Notes & brainstorming_ holds **Information & notes** (grouped into _Concept and design_, _Power and charging_, _People and conversations_, and _Other notes_, the same groups as on the Information & notes page) and **Unfinished notes**.
+4. **Other projects** — Outsourcing engineering and 3D to print
+5. **Team & lab** — partners and members, our lab, veteran business concept
+6. **Project records** — Communication (grouped into _People and groups_ and _Other notes_), Reports, and Orders
+7. **Reference** — Glossary, Feedback, All pages, and Maintainers
+
+Only the order and grouping in the sidebar changed; every page keeps its address. The top menu follows the same order: Start here, Problem, Charging station, Team & lab, All pages.
+
 ## What you may run into
 
 - Copied chats and meeting notes keep the original wording, including informal language

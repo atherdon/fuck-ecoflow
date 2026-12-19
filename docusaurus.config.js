@@ -534,11 +534,17 @@ const config = {
           src: 'img/logo.svg',
         },
         items: [
+          // Reader journey, in the same order as the sidebar:
+          // Start here -> Problem -> Charging station -> Team & lab -> All pages.
           {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
+            to: '/docs/intro',
+            label: 'Start here',
             position: 'left',
-            label: 'Docs',
+          },
+          {
+            to: '/docs/00-problem/problem-statement',
+            label: 'Problem',
+            position: 'left',
           },
           {
             to: '/docs/charging-station',
@@ -546,8 +552,13 @@ const config = {
             position: 'left',
           },
           {
-            to: '/docs/00-problem/problem-statement',
-            label: 'Problem',
+            to: '/docs/team',
+            label: 'Team & lab',
+            position: 'left',
+          },
+          {
+            to: '/docs/pages-index',
+            label: 'All pages',
             position: 'left',
           },
           {
@@ -578,6 +589,39 @@ const config = {
               {
                 label: 'Problem statement',
                 to: '/docs/00-problem/problem-statement',
+              },
+              {
+                label: 'Team & lab',
+                to: '/docs/team',
+              },
+              {
+                label: 'Glossary',
+                to: '/docs/glossary',
+              },
+              {
+                label: 'All pages',
+                to: '/docs/pages-index',
+              },
+            ],
+          },
+          {
+            title: 'Project records',
+            items: [
+              {
+                label: 'Outsourcing engineering',
+                to: '/docs/outsourcing-engineering',
+              },
+              {
+                label: 'Communication',
+                to: '/docs/communication',
+              },
+              {
+                label: 'Reports',
+                to: '/docs/reports',
+              },
+              {
+                label: 'Orders',
+                to: '/docs/orders',
               },
             ],
           },

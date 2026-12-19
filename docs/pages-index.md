@@ -1,6 +1,5 @@
 ---
 title: All pages index
-sidebar_label: All pages
 sidebar_position: 999
 ---
 
