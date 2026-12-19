@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(case-01): add two battery-pack workshop photos to Charging Station 1 [`#224`](https://github.com/atherdon/fuck-ecoflow/pull/224)
 - docs(nav): restructure sidebar, navbar and footer for a clearer reading order (EN + UK) [`#223`](https://github.com/atherdon/fuck-ecoflow/pull/223)
 - docs: polish Vitaliy notes and move his scheme to specification-only [`#222`](https://github.com/atherdon/fuck-ecoflow/pull/222)
 - docs(antey-energy): remove merge note and one photo, add table of contents [`#221`](https://github.com/atherdon/fuck-ecoflow/pull/221)
@@ -693,6 +694,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add files via upload [`75306c5`](https://github.com/atherdon/fuck-ecoflow/commit/75306c504d81728a8469f54eab6303094db7c661)
 - Add files via upload [`7e27ec7`](https://github.com/atherdon/fuck-ecoflow/commit/7e27ec7b35866d1d586b02580d694df19d391c8e)
 - Add files via upload [`6a42940`](https://github.com/atherdon/fuck-ecoflow/commit/6a42940ee7f3d551a45349cb5d4606303e3d2ad5)
+- docs(case-01): add two battery-pack workshop photos to the Case 01 section [`78344d1`](https://github.com/atherdon/fuck-ecoflow/commit/78344d156f9564f2851e9a2ba5420eb064bbc484)
 - chore(changelog): regenerate after merged pull request [`4fc7919`](https://github.com/atherdon/fuck-ecoflow/commit/4fc79197d13508610441690ef6abc16cf7ba407d)
 - chore(changelog): regenerate after merged pull request [`cb227a5`](https://github.com/atherdon/fuck-ecoflow/commit/cb227a51a0978244a5ccba86401c67428fa939c4)
 - Update readme.md [`f7c8d8d`](https://github.com/atherdon/fuck-ecoflow/commit/f7c8d8d5793ad534405b4bd9a7a2c6ae8e140846)
@@ -799,6 +801,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`6856c5c`](https://github.com/atherdon/fuck-ecoflow/commit/6856c5c92cd9a694a7cf130cf7a50e0f4715bf43)
 - Update intro.md [`1e688e6`](https://github.com/atherdon/fuck-ecoflow/commit/1e688e606920f7b6345bd45376b3c573c1dea1b8)
 - Add renovate.json [`9f7af52`](https://github.com/atherdon/fuck-ecoflow/commit/9f7af5226f1e30be09fddeb18627fcc04714b6a7)
+- chore(changelog): regenerate after merged pull request [`4782266`](https://github.com/atherdon/fuck-ecoflow/commit/4782266255ed9fbdd8a53de23f7ebe8183364d63)
 - chore(changelog): regenerate after merged pull request [`af5ef0a`](https://github.com/atherdon/fuck-ecoflow/commit/af5ef0ab3b82ee5e29124120b8ee2f4fc8f7d259)
 - chore(changelog): regenerate after merged pull request [`6cc70dd`](https://github.com/atherdon/fuck-ecoflow/commit/6cc70ddfd1692b013a9b5c1aed77f9ed9c3aa6d7)
 - docs: leave the Case 02 write-up untagged here [`833e940`](https://github.com/atherdon/fuck-ecoflow/commit/833e940338994845d7d9dbd259ffed357cb5ccc0)
