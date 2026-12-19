@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs: fix formatting of the charging-station main page [`#219`](https://github.com/atherdon/fuck-ecoflow/pull/219)
 - docs: make the problem statement page easier to read (EN + UK) [`#218`](https://github.com/atherdon/fuck-ecoflow/pull/218)
 - docs: format Vitaliy notes and merge both subpages into one page [`#217`](https://github.com/atherdon/fuck-ecoflow/pull/217)
 - docs: redesign the bilingual Start here (intro) landing page [`#216`](https://github.com/atherdon/fuck-ecoflow/pull/216)
@@ -310,6 +311,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 11111 [`f008752`](https://github.com/atherdon/fuck-ecoflow/commit/f008752c2b4ddd2cf82583f60144a7ac8526c905)
 - Add files via upload [`b57796d`](https://github.com/atherdon/fuck-ecoflow/commit/b57796dfc87b6e22c4247daa29d13fdc3d1911ec)
 - chore(docs-index): regenerate all-pages markdown list [`ee317a5`](https://github.com/atherdon/fuck-ecoflow/commit/ee317a5a5e3757c9df28aa5e344af15eadf5c72b)
+- docs(charging-station): fix formatting of the main charging-station page [`f987dfc`](https://github.com/atherdon/fuck-ecoflow/commit/f987dfccfbe4b08055b5e08477e699447ef4115d)
 - 111 [`1224619`](https://github.com/atherdon/fuck-ecoflow/commit/122461905b9d9489804b2cf807474307794caf71)
 - docs(communication): rename States-For-Ukraine to potreba [`aa275d7`](https://github.com/atherdon/fuck-ecoflow/commit/aa275d73542081e3bf302ac1cb6c25a8e133b159)
 - 1111 [`0b7115f`](https://github.com/atherdon/fuck-ecoflow/commit/0b7115f95d983139769caaefa802597cd75fd54a)
@@ -807,6 +809,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Create star.md [`d9dc0d8`](https://github.com/atherdon/fuck-ecoflow/commit/d9dc0d885c679827c1d7d9993dce608933b129a0)
 - Update cut-the-corners.md [`877af62`](https://github.com/atherdon/fuck-ecoflow/commit/877af6245be957b0122753f052890498aa431b42)
 - Update ai-is-stupid.md [`5046fae`](https://github.com/atherdon/fuck-ecoflow/commit/5046faeb98f64ac041ec2574035fb553ce045669)
+- chore(changelog): regenerate after merged pull request [`83d173a`](https://github.com/atherdon/fuck-ecoflow/commit/83d173aaaee189a5bebb6f69c3bccd96a940ffe0)
 - chore(changelog): regenerate after merged pull request [`036494a`](https://github.com/atherdon/fuck-ecoflow/commit/036494afa3c8770009507296391e4e329aed79b3)
 - docs(antey-energy): remove the broken [done] Notion links [`85dcd5e`](https://github.com/atherdon/fuck-ecoflow/commit/85dcd5e760b22595296cb86293052a5738517d90)
 - chore(changelog): regenerate after merged pull request [`cb77a8a`](https://github.com/atherdon/fuck-ecoflow/commit/cb77a8a7d296ff44cac48e5520c6be7d92ec9906)
