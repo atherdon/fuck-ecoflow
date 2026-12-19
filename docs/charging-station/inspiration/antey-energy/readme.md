@@ -11,10 +11,6 @@ Photos of the charging station built by the Antey Energy team, its specification
 
 Created: April 1, 2026 9:36 AM
 
-[[done]Antey Energy Specification](https://app.notion.com/p/done-Antey-Energy-Specification-21d2d71d8069819e81a7c403b931c01e?pvs=21)
-
-[[done]Antey Energy 2](https://app.notion.com/p/done-Antey-Energy-2-21d2d71d8069811cae0cc1345106ca3d?pvs=21)
-
 ![Antey Energy charging station, photo 1](./signal-2025-06-23-23-49-45-956-1.jpg)
 
 ![Antey Energy charging station, photo 2](./signal-2025-06-23-23-49-45-956.jpg)
