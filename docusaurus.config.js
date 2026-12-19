@@ -130,19 +130,19 @@ const manualRedirects = [
     from: ['/docs/charging-station/wb-vs-ecoflow/ai-is-stupid'],
   },
   {
-    to: '/docs/charging-station/inspiration#antey-energy-charging-station',
+    to: '/docs/charging-station/inspiration/antey-energy#antey-energy-charging-station',
     from: [
       '/docs/charging-station/inspiration/antey-energy/antey-energy-charging-station',
     ],
   },
   {
-    to: '/docs/charging-station/inspiration#antey-energy-specification',
+    to: '/docs/charging-station/inspiration/antey-energy#antey-energy-specification',
     from: [
       '/docs/charging-station/inspiration/antey-energy/antey-energy-specification',
     ],
   },
   {
-    to: '/docs/charging-station/inspiration#antey-energy-2',
+    to: '/docs/charging-station/inspiration/antey-energy#antey-energy-2',
     from: ['/docs/charging-station/inspiration/antey-energy/antey-energy-2'],
   },
   {
