@@ -5,7 +5,13 @@ sidebar_label: Antey Energy
 
 # Antey Energy
 
-Photos of the charging station built by the Antey Energy team, its specification, and additional photos. This page combines the three former Antey Energy pages (Antey Energy Charging Station, Antey Energy Specification and Antey Energy 2).
+Photos of the charging station built by the Antey Energy team, its specification, and additional photos.
+
+## Contents
+
+- [Charging station photos](#antey-energy-charging-station)
+- [Specification](#antey-energy-specification)
+- [Additional photos (Antey Energy 2)](#antey-energy-2)
 
 ## Charging station photos {#antey-energy-charging-station}
 
@@ -27,25 +33,23 @@ Created: April 1, 2026 9:36 AM
 
 ![Antey Energy charging station, photo 8](./signal-2025-09-30-15-28-04-261.jpg)
 
-![Antey Energy charging station, photo 9](./signal-2025-09-30-15-28-04-261-1.jpg)
+![Antey Energy charging station, photo 9](./signal-2025-09-30-15-28-49-174.jpg)
 
-![Antey Energy charging station, photo 10](./signal-2025-09-30-15-28-49-174.jpg)
+![Antey Energy charging station, photo 10](./signal-2025-09-30-15-28-49-174-1.jpg)
 
-![Antey Energy charging station, photo 11](./signal-2025-09-30-15-28-49-174-1.jpg)
+![Antey Energy charging station, photo 11](./signal-2025-09-30-15-28-49-174-4.jpg)
 
-![Antey Energy charging station, photo 12](./signal-2025-09-30-15-28-49-174-4.jpg)
+![Antey Energy charging station, photo 12](./signal-2025-09-30-15-28-49-174-3.jpg)
 
-![Antey Energy charging station, photo 13](./signal-2025-09-30-15-28-49-174-3.jpg)
+![Antey Energy charging station, photo 13](./signal-2025-09-30-15-28-49-174-5.jpg)
 
-![Antey Energy charging station, photo 14](./signal-2025-09-30-15-28-49-174-5.jpg)
+![Antey Energy charging station, photo 14](./signal-2025-10-04-10-56-04-367.jpg)
 
-![Antey Energy charging station, photo 15](./signal-2025-10-04-10-56-04-367.jpg)
+![Antey Energy charging station, photo 15](./signal-2025-06-23-23-49-46-088-2.jpg)
 
-![Antey Energy charging station, photo 16](./signal-2025-06-23-23-49-46-088-2.jpg)
+![Antey Energy charging station, photo 16](./signal-2025-06-23-23-49-46-202.jpg)
 
-![Antey Energy charging station, photo 17](./signal-2025-06-23-23-49-46-202.jpg)
-
-![Antey Energy charging station, photo 18](./signal-2025-06-23-23-49-46-088.jpg)
+![Antey Energy charging station, photo 17](./signal-2025-06-23-23-49-46-088.jpg)
 
 ## Specification {#antey-energy-specification}
 
