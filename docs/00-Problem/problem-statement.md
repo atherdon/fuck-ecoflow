@@ -7,6 +7,16 @@ sidebar_position: 1
 
 # Problem statement
 
+## Contents
+
+- [Life on the Pokrovsk Direction](#life-on-the-pokrovsk-direction)
+- [A Special Operation](#a-special-operation)
+- [The Problem](#the-problem)
+- [A Better Solution](#a-better-solution)
+- [Related pages](#related-pages)
+
+---
+
 ## Life on the Pokrovsk Direction
 
 On the Pokrovsk front, we have once again found ourselves inside a pocket. We are being hit from three sides. As always, we are holding our ground, but it comes at a heavy cost — in energy, blood, and equipment.
@@ -14,6 +24,8 @@ On the Pokrovsk front, we have once again found ourselves inside a pocket. We ar
 Our kill zone stretches for more than 17 kilometers. Vehicles cannot reach our positions, and we do not have enough ground robots, so our Mavic reconnaissance teams have to carry their equipment by hand.
 
 For the past year, we have operated as an Unmanned Systems Company with 11 positions. I am responsible for three heavy bomber drone positions: two Vampire positions and one FPV mining team. Recently, I was also assigned responsibility for two additional heavy drone positions from another battalion.
+
+---
 
 ## A Special Operation
 
@@ -35,9 +47,13 @@ Everything was delivered except for the generator and mast, which were already a
 
 We even packed a small portable power station inside a fabric softener container. We tested it by dropping it from half a meter, and the brand-new unit survived without damage.
 
+---
+
 ## The Problem
 
+:::info[The core problem]
 The equipment is expensive. Most of it is purchased by volunteers.
+:::
 
 When the Mavic operators first moved in, the situation was still relatively manageable. But once the reconnaissance position is discovered and attacked, evacuation becomes difficult. Heavy equipment is often left behind and eventually destroyed by enemy fire.
 
@@ -57,6 +73,8 @@ Because donations in Germany receive tax benefits, the logistics chain becomes e
 6. In Chernivtsi, Valentina sorts the shipments, prepares foundation paperwork, assigns recipients, and sends everything through Nova Poshta.
 7. Only then does the equipment finally reach the military.
 
+---
+
 ## A Better Solution
 
 If I can establish local production of large power banks in Ukraine, the process would become much simpler:
@@ -69,6 +87,8 @@ If I can establish local production of large power banks in Ukraine, the process
 The most expensive part of any power station is the battery cells. We already have many damaged battery packs available. They simply need to be sorted, tested, recharged, and rebuilt into a form factor that better suits military needs.
 
 I will tell the story of my "Vampire Laboratory" project in a separate document.
+
+---
 
 ## Related pages
 
