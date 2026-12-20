@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- fix(wb-vs-ecoflow): point Antey Energy chat links to the Antey Energy photos section [`#230`](https://github.com/atherdon/fuck-ecoflow/pull/230)
 - feat: redesign homepage with assemblya layout and search bar [`#226`](https://github.com/atherdon/fuck-ecoflow/pull/226)
 - docs(inspiration): add Zaruba NL1 and DEFOKI SCOUT to small simple projects [`#225`](https://github.com/atherdon/fuck-ecoflow/pull/225)
 - docs(case-01): add two battery-pack workshop photos to Charging Station 1 [`#224`](https://github.com/atherdon/fuck-ecoflow/pull/224)
@@ -914,6 +915,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`d940b6f`](https://github.com/atherdon/fuck-ecoflow/commit/d940b6f34edc2e10aa92cbf80f97e3f12aa1fece)
 - chore(changelog): regenerate after merged pull request [`d39fb95`](https://github.com/atherdon/fuck-ecoflow/commit/d39fb95251a2f274c00611753a0b5bf85782ec95)
 - chore(changelog): regenerate after merged pull request [`02d138f`](https://github.com/atherdon/fuck-ecoflow/commit/02d138fe5d48c1645b1be753c3e565958c24dced)
 - chore(changelog): regenerate after merged pull request [`3fadc65`](https://github.com/atherdon/fuck-ecoflow/commit/3fadc65dff8ef2f1a042d7059f84f1a080d8e56c)
