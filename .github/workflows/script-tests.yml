@@ -1,0 +1,31 @@
+name: Script tests
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/script-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/script-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  script-tests:
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-npm-check.yml@v2
+    with:
+      working-directory: .
+      cache-dependency-path: package-lock.json
+      node-version: '24'
+      job-name: Script unit tests
+      # Zero-dependency tests (node:test) for scripts/*.mjs; see scripts/test/README.md
+      run-command: node --test 'scripts/test/*.test.mjs'
