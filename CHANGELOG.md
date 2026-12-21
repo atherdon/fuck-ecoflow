@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- test(scripts): add node:test unit tests and fix git path quoting [`#229`](https://github.com/atherdon/fuck-ecoflow/pull/229)
 - docs(usb-to-xt60): add the Dropbox video and regroup the page (EN + UK) (#203) [`#228`](https://github.com/atherdon/fuck-ecoflow/pull/228)
 - docs(maintainers): refresh unreferenced media audit (#166) [`#227`](https://github.com/atherdon/fuck-ecoflow/pull/227)
 - fix(wb-vs-ecoflow): point Antey Energy chat links to the Antey Energy photos section [`#230`](https://github.com/atherdon/fuck-ecoflow/pull/230)
@@ -828,6 +829,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Create star.md [`d9dc0d8`](https://github.com/atherdon/fuck-ecoflow/commit/d9dc0d885c679827c1d7d9993dce608933b129a0)
 - Update cut-the-corners.md [`877af62`](https://github.com/atherdon/fuck-ecoflow/commit/877af6245be957b0122753f052890498aa431b42)
 - Update ai-is-stupid.md [`5046fae`](https://github.com/atherdon/fuck-ecoflow/commit/5046faeb98f64ac041ec2574035fb553ce045669)
+- chore(changelog): regenerate after merged pull request [`44aad55`](https://github.com/atherdon/fuck-ecoflow/commit/44aad558d994c6b51faa9ae623a98468ff790093)
 - chore(changelog): regenerate after merged pull request [`83d173a`](https://github.com/atherdon/fuck-ecoflow/commit/83d173aaaee189a5bebb6f69c3bccd96a940ffe0)
 - chore(changelog): regenerate after merged pull request [`036494a`](https://github.com/atherdon/fuck-ecoflow/commit/036494afa3c8770009507296391e4e329aed79b3)
 - docs(antey-energy): remove the broken [done] Notion links [`85dcd5e`](https://github.com/atherdon/fuck-ecoflow/commit/85dcd5e760b22595296cb86293052a5738517d90)
