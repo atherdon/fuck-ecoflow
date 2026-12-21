@@ -9,8 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(usb-to-xt60): add the Dropbox video and regroup the page (EN + UK) (#203) [`#228`](https://github.com/atherdon/fuck-ecoflow/pull/228)
 - docs(maintainers): refresh unreferenced media audit (#166) [`#227`](https://github.com/atherdon/fuck-ecoflow/pull/227)
 - fix(wb-vs-ecoflow): point Antey Energy chat links to the Antey Energy photos section [`#230`](https://github.com/atherdon/fuck-ecoflow/pull/230)
+- docs(usb-to-xt60): add the Dropbox video and regroup the page (EN + UK) [`#203`](https://github.com/atherdon/fuck-ecoflow/pull/203)
 - feat: redesign homepage with assemblya layout and search bar [`#226`](https://github.com/atherdon/fuck-ecoflow/pull/226)
 - docs(inspiration): add Zaruba NL1 and DEFOKI SCOUT to small simple projects [`#225`](https://github.com/atherdon/fuck-ecoflow/pull/225)
 - docs(case-01): add two battery-pack workshop photos to Charging Station 1 [`#224`](https://github.com/atherdon/fuck-ecoflow/pull/224)
@@ -231,6 +233,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- docs(usb-to-xt60): add the Dropbox video and regroup the page (EN + UK) (#203) [`#203`](https://github.com/atherdon/fuck-ecoflow/issues/203)
 - docs(lab): add the 8 September 2026 lab photos to Our lab page [`#200`](https://github.com/atherdon/fuck-ecoflow/issues/200)
 - docs(outsourcing): add Lesnik page with photos and video [`#89`](https://github.com/atherdon/fuck-ecoflow/issues/89)
 
@@ -864,6 +867,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`31aa25d`](https://github.com/atherdon/fuck-ecoflow/commit/31aa25d688fa9a58a8cf4763dc6353b5c55cc21d)
 - chore(changelog): regenerate after merged pull request [`a17d20f`](https://github.com/atherdon/fuck-ecoflow/commit/a17d20fa27da98aae1e1ceb727fb526e4a0224ba)
 - chore(changelog): regenerate after merged pull request [`4a1ae59`](https://github.com/atherdon/fuck-ecoflow/commit/4a1ae592e2310989667de3a98fee2d0eb9fbe1cc)
 - chore(changelog): regenerate after merged pull request [`d55bd49`](https://github.com/atherdon/fuck-ecoflow/commit/d55bd4903707e79555a04a1ac532a67351f06b9a)
