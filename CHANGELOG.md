@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(maintainers): refresh unreferenced media audit (#166) [`#227`](https://github.com/atherdon/fuck-ecoflow/pull/227)
 - fix(wb-vs-ecoflow): point Antey Energy chat links to the Antey Energy photos section [`#230`](https://github.com/atherdon/fuck-ecoflow/pull/230)
 - feat: redesign homepage with assemblya layout and search bar [`#226`](https://github.com/atherdon/fuck-ecoflow/pull/226)
 - docs(inspiration): add Zaruba NL1 and DEFOKI SCOUT to small simple projects [`#225`](https://github.com/atherdon/fuck-ecoflow/pull/225)
@@ -280,6 +281,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs(charging-station): make the smart-people chat readable on mobile and illustrate its links [`16f8ce0`](https://github.com/atherdon/fuck-ecoflow/commit/16f8ce0edcbe54f2b2ec5b1be1bf932a2193499f)
 - docs(charging-station): physicist page as landing, versions second, inspiration as side projects [`6daaca1`](https://github.com/atherdon/fuck-ecoflow/commit/6daaca106587d71b81a0a1d3e1dd0e6e04512b5f)
 - Add files via upload [`6f9b052`](https://github.com/atherdon/fuck-ecoflow/commit/6f9b052f41ecd2bc5c280f129421e6558e19ddc2)
+- docs(maintainers): refresh unreferenced media audit for #166 [`024f801`](https://github.com/atherdon/fuck-ecoflow/commit/024f801472bb86310c29a14bca0ba7f7d10da458)
 - chore(docs-index): regenerate all-pages markdown list [`b4c13e8`](https://github.com/atherdon/fuck-ecoflow/commit/b4c13e8522c77d5b47047c5cb6955d056619636a)
 - chore(docs-index): drop row numbers so PRs stop conflicting on pages-index.md [`8085f81`](https://github.com/atherdon/fuck-ecoflow/commit/8085f81a39c5b03e0ce7df764c93226843b1470b)
 - chore(docs-index): regenerate all-pages markdown list [`433cec2`](https://github.com/atherdon/fuck-ecoflow/commit/433cec2eb6dca3a4ee1d3019b56786cd60801239)
@@ -915,6 +917,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`d24792e`](https://github.com/atherdon/fuck-ecoflow/commit/d24792e3e4b1ba026cae80192f2683168f765d9c)
 - chore(changelog): regenerate after merged pull request [`d940b6f`](https://github.com/atherdon/fuck-ecoflow/commit/d940b6f34edc2e10aa92cbf80f97e3f12aa1fece)
 - chore(changelog): regenerate after merged pull request [`d39fb95`](https://github.com/atherdon/fuck-ecoflow/commit/d39fb95251a2f274c00611753a0b5bf85782ec95)
 - chore(changelog): regenerate after merged pull request [`02d138f`](https://github.com/atherdon/fuck-ecoflow/commit/02d138fe5d48c1645b1be753c3e565958c24dced)
