@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- chore(deps): update node.js to v26.15.1 [`#231`](https://github.com/atherdon/fuck-ecoflow/pull/231)
 - test(scripts): add node:test unit tests and fix git path quoting [`#229`](https://github.com/atherdon/fuck-ecoflow/pull/229)
 - docs(usb-to-xt60): add the Dropbox video and regroup the page (EN + UK) (#203) [`#228`](https://github.com/atherdon/fuck-ecoflow/pull/228)
 - docs(maintainers): refresh unreferenced media audit (#166) [`#227`](https://github.com/atherdon/fuck-ecoflow/pull/227)
@@ -923,6 +924,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`25dca38`](https://github.com/atherdon/fuck-ecoflow/commit/25dca38a37d437cadfb351d636ddf87a4db63de3)
 - chore(changelog): regenerate after merged pull request [`d24792e`](https://github.com/atherdon/fuck-ecoflow/commit/d24792e3e4b1ba026cae80192f2683168f765d9c)
 - chore(changelog): regenerate after merged pull request [`d940b6f`](https://github.com/atherdon/fuck-ecoflow/commit/d940b6f34edc2e10aa92cbf80f97e3f12aa1fece)
 - chore(changelog): regenerate after merged pull request [`d39fb95`](https://github.com/atherdon/fuck-ecoflow/commit/d39fb95251a2f274c00611753a0b5bf85782ec95)
