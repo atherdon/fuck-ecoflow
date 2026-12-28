@@ -3,6 +3,10 @@ title: WB BeNeLux
 sidebar_label: WB BeNeLux
 ---
 
+# WB BeNeLux
+
+## Side story: starting an outsourcing company at 22
+
 Side story: when I was 22, I started my own outsourcing company.
 
 We didn't steal clients. We didn't overprice or fool anyone.
@@ -21,9 +25,13 @@ I learned English only because I had no other choice. If I couldn't convince my 
 
 Our market was the worldwide market. A very competitive place, I would say.
 
+## The first office
+
 This is how we collected our first $900 to open our first office.
 
 Our window faced a sidewall. At the bottom was a huge trash bin.
+
+## Five years later
 
 Five years later, we failed.
 
@@ -39,9 +47,11 @@ $0 paid.
 
 And at that time, it was 2014. So I was paying rent for three families.
 
-Me + granny.
-Mother.
-Aunt + her husband.
+- Me + granny.
+- Mother.
+- Aunt + her husband.
+
+## Results
 
 Our result: ~$236k moved into Ukraine using our intellect.
 
