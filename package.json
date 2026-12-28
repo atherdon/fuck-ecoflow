@@ -22,6 +22,7 @@
     "test": "npm run check:naming && npm run check:media",
     "generate:docs-index": "node ./scripts/generate-docs-index.mjs",
     "check:images": "node ./scripts/check-missing-images.mjs",
+    "audit:readability": "node ./scripts/check-readability.mjs",
     "i18n:sync-uk": "node ./scripts/sync-uk-docs.mjs",
     "check:i18n": "npm run i18n:sync-uk -- --check && node ./scripts/check-i18n.mjs"
   },
