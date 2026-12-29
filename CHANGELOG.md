@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(inspiration): make the Inspiration page easier to scan (gallery layout) [`#232`](https://github.com/atherdon/fuck-ecoflow/pull/232)
 - feat(i18n): add a French (fr) locale [`#261`](https://github.com/atherdon/fuck-ecoflow/pull/261)
 - chore(deps): update node.js to v26.15.1 [`#231`](https://github.com/atherdon/fuck-ecoflow/pull/231)
 - test(scripts): add node:test unit tests and fix git path quoting [`#229`](https://github.com/atherdon/fuck-ecoflow/pull/229)
@@ -320,6 +321,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 111 [`8911900`](https://github.com/atherdon/fuck-ecoflow/commit/891190029fb1b42b28d42a5c628e4d398f38b4ed)
 - Delete docs/01-outsourcing-engineering/AssemBLYA/readme.md [`ee511bf`](https://github.com/atherdon/fuck-ecoflow/commit/ee511bfcd72e2cc916dc89c18159db17c7eb7c88)
 - Add naming convention CI check [`bc2e9c0`](https://github.com/atherdon/fuck-ecoflow/commit/bc2e9c027ec7b65effb39ad417ff8ab98c446160)
+- docs(inspiration): lay out the Inspiration page like specification-only [`831e256`](https://github.com/atherdon/fuck-ecoflow/commit/831e25618b4845061bda25be6c692af483b54cd9)
 - docs: move AI is stupid under Overview, with a table of contents [`7b59685`](https://github.com/atherdon/fuck-ecoflow/commit/7b596859cd32258705e1466ad7599452994a3c1c)
 - chore(docs-index): regenerate all-pages markdown list [`ed1e6aa`](https://github.com/atherdon/fuck-ecoflow/commit/ed1e6aa003fd7f5277bf6505e18c403023176e9b)
 - 111 [`45e72e7`](https://github.com/atherdon/fuck-ecoflow/commit/45e72e76f8cbfb2d69118b727c517fd49230f9a5)
@@ -925,6 +927,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`0adce02`](https://github.com/atherdon/fuck-ecoflow/commit/0adce0234d90e69f1104b17b395a52f209edcc7c)
 - chore(changelog): regenerate after merged pull request [`a622077`](https://github.com/atherdon/fuck-ecoflow/commit/a6220770242f7d7201ee4cbbec1cc3711f435daf)
 - chore(changelog): regenerate after merged pull request [`25dca38`](https://github.com/atherdon/fuck-ecoflow/commit/25dca38a37d437cadfb351d636ddf87a4db63de3)
 - chore(changelog): regenerate after merged pull request [`d24792e`](https://github.com/atherdon/fuck-ecoflow/commit/d24792e3e4b1ba026cae80192f2683168f765d9c)
