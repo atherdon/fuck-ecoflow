@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- chore(scripts): add a readability audit for long docs pages [`#233`](https://github.com/atherdon/fuck-ecoflow/pull/233)
 - docs(inspiration): make the Inspiration page easier to scan (gallery layout) [`#232`](https://github.com/atherdon/fuck-ecoflow/pull/232)
 - feat(i18n): add a French (fr) locale [`#261`](https://github.com/atherdon/fuck-ecoflow/pull/261)
 - chore(deps): update node.js to v26.15.1 [`#231`](https://github.com/atherdon/fuck-ecoflow/pull/231)
@@ -873,6 +874,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`eed8267`](https://github.com/atherdon/fuck-ecoflow/commit/eed8267b1af97a34e98dde66bded3d8af4958704)
 - chore(changelog): regenerate after merged pull request [`31aa25d`](https://github.com/atherdon/fuck-ecoflow/commit/31aa25d688fa9a58a8cf4763dc6353b5c55cc21d)
 - chore(changelog): regenerate after merged pull request [`a17d20f`](https://github.com/atherdon/fuck-ecoflow/commit/a17d20fa27da98aae1e1ceb727fb526e4a0224ba)
 - chore(changelog): regenerate after merged pull request [`4a1ae59`](https://github.com/atherdon/fuck-ecoflow/commit/4a1ae592e2310989667de3a98fee2d0eb9fbe1cc)
