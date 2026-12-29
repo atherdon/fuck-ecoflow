@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(completed cases): show Case 02 and Case 01 photos in gallery grids [`#234`](https://github.com/atherdon/fuck-ecoflow/pull/234)
 - chore(scripts): add a readability audit for long docs pages [`#233`](https://github.com/atherdon/fuck-ecoflow/pull/233)
 - docs(inspiration): make the Inspiration page easier to scan (gallery layout) [`#232`](https://github.com/atherdon/fuck-ecoflow/pull/232)
 - feat(i18n): add a French (fr) locale [`#261`](https://github.com/atherdon/fuck-ecoflow/pull/261)
@@ -929,6 +930,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`8235553`](https://github.com/atherdon/fuck-ecoflow/commit/82355530bf24049dca0f7a81d98c7e3ba023d35a)
 - chore(changelog): regenerate after merged pull request [`0adce02`](https://github.com/atherdon/fuck-ecoflow/commit/0adce0234d90e69f1104b17b395a52f209edcc7c)
 - chore(changelog): regenerate after merged pull request [`a622077`](https://github.com/atherdon/fuck-ecoflow/commit/a6220770242f7d7201ee4cbbec1cc3711f435daf)
 - chore(changelog): regenerate after merged pull request [`25dca38`](https://github.com/atherdon/fuck-ecoflow/commit/25dca38a37d437cadfb351d636ddf87a4db63de3)
