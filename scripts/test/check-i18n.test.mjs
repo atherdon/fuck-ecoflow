@@ -113,3 +113,48 @@ test('reports a page listed both as a uk-only copy and as a translation', (t) =>
     /listed both in "pages" and "translations": both\.md/,
   );
 });
+
+const FR = 'i18n/fr/docusaurus-plugin-content-docs/current';
+
+test('passes when fr files mirror docs pages', (t) => {
+  const root = fixture(t, {
+    'docs/intro.md': 'a',
+    'docs/glossary.md': 'b',
+    [`${FR}/intro.md`]: 'Commencer ici',
+    [`${FR}/glossary.md`]: 'Glossaire',
+  });
+  const res = run(root);
+  assert.equal(res.status, 0, res.stderr);
+  assert.match(
+    res.stdout,
+    /i18n structure OK: 0 uk file\(s\), 0 translation\(s\), 2 fr file\(s\)\./,
+  );
+});
+
+test('reports orphan fr files that have no page in docs/', (t) => {
+  const root = fixture(t, {
+    'docs/intro.md': 'a',
+    [`${FR}/intro.md`]: 'Commencer ici',
+    [`${FR}/team/orphan.mdx`]: 'x',
+  });
+  const res = run(root);
+  assert.equal(res.status, 1);
+  assert.match(
+    res.stderr,
+    /- orphan fr file \(no docs\/team\/orphan\.mdx, so it is never published\): i18n\/fr\/docusaurus-plugin-content-docs\/current\/team\/orphan\.mdx/,
+  );
+  assert.match(res.stderr, /1 i18n problem\(s\) found\./);
+});
+
+test('reports orphan uk and fr files together', (t) => {
+  const root = fixture(t, {
+    'docs/a.md': 'a',
+    [`${UK}/gone.md`]: 'x',
+    [`${FR}/gone.md`]: 'x',
+  });
+  const res = run(root);
+  assert.equal(res.status, 1);
+  assert.match(res.stderr, /orphan uk file/);
+  assert.match(res.stderr, /orphan fr file/);
+  assert.match(res.stderr, /2 i18n problem\(s\) found\./);
+});

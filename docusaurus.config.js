@@ -456,11 +456,12 @@ const config = {
   },
 
   // English is the default locale and keeps the current URLs.
-  // Ukrainian is served under /uk/ (for example /fuck-ecoflow/uk/docs/intro).
-  // Translations live in i18n/uk/ — see https://docusaurus.io/docs/i18n/tutorial
+  // Ukrainian is served under /uk/ (for example /fuck-ecoflow/uk/docs/intro),
+  // French under /fr/ (for example /fuck-ecoflow/fr/docs/intro).
+  // Translations live in i18n/uk/ and i18n/fr/ — see https://docusaurus.io/docs/i18n/tutorial
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'uk'],
+    locales: ['en', 'uk', 'fr'],
     localeConfigs: {
       en: {
         label: 'English',
@@ -469,6 +470,10 @@ const config = {
       uk: {
         label: 'Українська',
         htmlLang: 'uk-UA',
+      },
+      fr: {
+        label: 'Français',
+        htmlLang: 'fr-FR',
       },
     },
   },

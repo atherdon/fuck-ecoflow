@@ -1,0 +1,34 @@
+{
+  "title": {
+    "message": "Fuck Ecoflow",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Logo Fuck Ecoflow",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Start here": {
+    "message": "Commencer ici",
+    "description": "Navbar item with label Start here"
+  },
+  "item.label.Problem": {
+    "message": "Problème",
+    "description": "Navbar item with label Problem"
+  },
+  "item.label.Charging station": {
+    "message": "Station de recharge",
+    "description": "Navbar item with label Charging station"
+  },
+  "item.label.Team & lab": {
+    "message": "Équipe et laboratoire",
+    "description": "Navbar item with label Team & lab"
+  },
+  "item.label.All pages": {
+    "message": "Toutes les pages",
+    "description": "Navbar item with label All pages"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

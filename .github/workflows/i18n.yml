@@ -1,10 +1,11 @@
 name: i18n
 
-# Multi-language checks for the English + Ukrainian (uk) site.
-# - Check uk translations: uk copies are up to date (npm run i18n:sync-uk -- --check),
-#   no orphan uk files, translations list matches the files.
+# Multi-language checks for the English + Ukrainian (uk) + French (fr) site.
+# - Check translations: uk copies are up to date (npm run i18n:sync-uk -- --check),
+#   no orphan uk or fr files, translations list matches the files.
 # - Build Ukrainian site: builds only the uk locale, so broken links in /uk/
 #   pages fail with a uk-specific check (onBrokenLinks: 'throw').
+# - Build French site: the same for the fr locale (/fr/ pages).
 # The English locale is built by "Build docs".
 
 on:
@@ -35,7 +36,7 @@ jobs:
       working-directory: .
       cache-dependency-path: package-lock.json
       node-version: '24'
-      job-name: Check uk translations
+      job-name: Check uk and fr translations
       run-command: npm run check:i18n
 
   build-uk:
@@ -47,3 +48,13 @@ jobs:
       lfs: true
       job-name: Build Ukrainian site (broken links)
       run-command: npm run build -- --locale uk
+
+  build-fr:
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-npm-check.yml@v2
+    with:
+      working-directory: .
+      cache-dependency-path: package-lock.json
+      node-version: '24'
+      lfs: true
+      job-name: Build French site (broken links)
+      run-command: npm run build -- --locale fr

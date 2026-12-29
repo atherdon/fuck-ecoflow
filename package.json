@@ -23,6 +23,7 @@
     "generate:docs-index": "node ./scripts/generate-docs-index.mjs",
     "check:images": "node ./scripts/check-missing-images.mjs",
     "i18n:sync-uk": "node ./scripts/sync-uk-docs.mjs",
+    "build:fr": "docusaurus build --locale fr",
     "check:i18n": "npm run i18n:sync-uk -- --check && node ./scripts/check-i18n.mjs"
   },
   "dependencies": {

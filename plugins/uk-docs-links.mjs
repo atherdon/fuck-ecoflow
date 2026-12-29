@@ -1,27 +1,34 @@
 /**
- * Keep relative Markdown links working in the Ukrainian (uk) build.
+ * Keep relative Markdown links working in the translated builds (uk, fr).
  *
- * Some pages have a uk file in i18n/uk/docusaurus-plugin-content-docs/current/
- * (a copy of a Ukrainian page, or a translation of an English one). In the uk build Docusaurus
- * only knows that copy, so a relative link such as `./волонтери.md` written in
- * an untranslated page under docs/ no longer resolves and the build fails
- * with "broken links".
+ * Some pages have a translated file in
+ * i18n/<locale>/docusaurus-plugin-content-docs/current/ (for uk: a copy of a
+ * Ukrainian page, or a translation of an English one; for fr: a translation).
+ * In that locale's build Docusaurus only knows the translated copy, so a
+ * relative link such as `./волонтери.md` written in an untranslated page under
+ * docs/ no longer resolves and the build fails with "broken links".
  *
  * This file provides:
  * - `ukDocsLocalePlugin`: a tiny Docusaurus plugin that records which locale
  *   is being built (Docusaurus builds the locales one after another).
- * - `remarkUkDocsLinks`: a remark plugin that, only in the uk build and only
- *   for files under docs/, points links to a page that has a uk file at that file
- *   (as an `@site/...` path, which Docusaurus resolves to the right URL).
+ * - `remarkUkDocsLinks`: a remark plugin that, only in a translated locale's
+ *   build and only for files under docs/, points links to a page that has a
+ *   file in that locale at that file (as an `@site/...` path, which Docusaurus
+ *   resolves to the right URL).
  *
  * The English build and the Markdown files themselves are not changed.
+ *
+ * The export names keep "Uk" for backwards compatibility with
+ * docusaurus.config.js; both locales are handled.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const LOCALE_ENV = 'FUCK_ECOFLOW_DOCS_LOCALE';
-const UK_DOCS_DIR = 'i18n/uk/docusaurus-plugin-content-docs/current';
+const DEFAULT_LOCALE = 'en';
+const localeDocsDir = (locale) =>
+  `i18n/${locale}/docusaurus-plugin-content-docs/current`;
 const SITE_DIR = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 
 export function ukDocsLocalePlugin(context) {
@@ -40,8 +47,10 @@ export function remarkUkDocsLinks({ siteDir = SITE_DIR } = {}) {
   const docsDir = path.join(siteDir, 'docs');
 
   return (tree, file) => {
-    if (process.env[LOCALE_ENV] !== 'uk') return;
+    const locale = process.env[LOCALE_ENV];
+    if (!locale || locale === DEFAULT_LOCALE) return;
     if (!file.path || !file.path.startsWith(`${docsDir}${path.sep}`)) return;
+    const localeDir = localeDocsDir(locale);
 
     visitLinks(tree, (node) => {
       const url = node.url;
@@ -60,9 +69,9 @@ export function remarkUkDocsLinks({ siteDir = SITE_DIR } = {}) {
       const target = path.resolve(path.dirname(file.path), decoded);
       const relative = path.relative(docsDir, target).split(path.sep).join('/');
       if (relative.startsWith('..')) return;
-      if (!fs.existsSync(path.join(siteDir, UK_DOCS_DIR, relative))) return;
+      if (!fs.existsSync(path.join(siteDir, localeDir, relative))) return;
 
-      node.url = `@site/${UK_DOCS_DIR}/${encodeURI(relative)}${suffix}`;
+      node.url = `@site/${localeDir}/${encodeURI(relative)}${suffix}`;
     });
   };
 }
