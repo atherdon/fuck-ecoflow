@@ -494,7 +494,7 @@
     "message": "Усі сторінки"
   },
   "homepage.explore.allPages.desc": {
-    "message": "Повний перелік усіх сторінок документації англійською та українською."
+    "message": "Повний перелік усіх сторінок документації англійською, українською та французькою."
   },
   "homepage.principles.eyebrow": {
     "message": "Принципи"
@@ -524,7 +524,7 @@
     "message": "Відкрита документація"
   },
   "homepage.principle.openDocs.text": {
-    "message": "Робочі нотатки, специфікації, готові кейси та висновки у відкритому доступі англійською й українською."
+    "message": "Робочі нотатки, специфікації, готові кейси та висновки у відкритому доступі англійською, українською та французькою."
   },
   "homepage.platform.eyebrow": {
     "message": "Архітектура"
@@ -557,7 +557,7 @@
     "message": "Готові зануритися?"
   },
   "homepage.closing.body": {
-    "message": "Почніть із головного путівника, перегляньте всі сторінки сайту або перемкніть мову між англійською та українською в меню."
+    "message": "Почніть із головного путівника, перегляньте всі сторінки сайту або перемкніть мову між англійською, українською та французькою в меню."
   },
   "homepage.closing.cta.start": {
     "message": "Почати тут"
@@ -609,5 +609,14 @@
   },
   "homepageSearch.chip.battery.query": {
     "message": "60ah"
+  },
+  "languageNotice.fr.translated": {
+    "message": "This page is also available in English."
+  },
+  "languageNotice.fr.notTranslated": {
+    "message": "This page has no French version yet, so the original is shown."
+  },
+  "languageNotice.alsoFrench": {
+    "message": "Ця сторінка є також французькою."
   }
 }

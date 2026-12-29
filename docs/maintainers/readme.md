@@ -13,4 +13,4 @@ Technical notes for people who maintain this documentation site and its media. T
 - [Repository organization](./repository-organization.md)
 - [MP4 media manifest](./mp4-media-manifest.md)
 - [Unreferenced media audit](./unreferenced-media-audit.md)
-- [Translations (English and Ukrainian)](./translations.md)
+- [Translations (English, Ukrainian and French)](./translations.md)

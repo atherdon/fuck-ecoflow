@@ -1,0 +1,370 @@
+{
+  "version.label": {
+    "message": "Actuelle",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Problem": {
+    "message": "Problème",
+    "description": "The label for category 'Problem' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Charging station": {
+    "message": "Station de recharge",
+    "description": "The label for category 'Charging station' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Overview": {
+    "message": "Vue d’ensemble",
+    "description": "The label for category 'Overview' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Versions": {
+    "message": "Versions",
+    "description": "The label for category 'Versions' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Completed cases": {
+    "message": "Mallettes terminées",
+    "description": "The label for category 'Completed cases' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Case 03 — Number Three": {
+    "message": "Mallette 03 — Numéro trois",
+    "description": "The label for category 'Case 03 — Number Three' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.White box vs EcoFlow": {
+    "message": "White box contre EcoFlow",
+    "description": "The label for category 'White box vs EcoFlow' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.charging-station-tasks": {
+    "message": "Tâches",
+    "description": "The label for category 'Tasks' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Power Core": {
+    "message": "Power Core",
+    "description": "The label for category 'Power Core' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Inspiration & side projects": {
+    "message": "Inspiration et projets annexes",
+    "description": "The label for category 'Inspiration & side projects' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Notes & brainstorming": {
+    "message": "Notes et brainstorming",
+    "description": "The label for category 'Notes & brainstorming' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Information & notes": {
+    "message": "Informations et notes",
+    "description": "The label for category 'Information & notes' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Concept and design": {
+    "message": "Concept et conception",
+    "description": "The label for category 'Concept and design' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Power and charging": {
+    "message": "Alimentation et recharge",
+    "description": "The label for category 'Power and charging' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Batteries": {
+    "message": "Batteries",
+    "description": "The label for category 'Batteries' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.People and conversations": {
+    "message": "Personnes et échanges",
+    "description": "The label for category 'People and conversations' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Grants": {
+    "message": "Subventions",
+    "description": "The label for category 'Grants' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Other notes": {
+    "message": "Autres notes",
+    "description": "The label for category 'Other notes' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Miscellaneous notes": {
+    "message": "Notes diverses",
+    "description": "The label for category 'Miscellaneous notes' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Other projects": {
+    "message": "Autres projets",
+    "description": "The label for category 'Other projects' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Outsourcing engineering": {
+    "message": "Ingénierie externalisée",
+    "description": "The label for category 'Outsourcing engineering' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Charging station (outsourcing notes)": {
+    "message": "Station de recharge (notes d’externalisation)",
+    "description": "The label for category 'Charging station (outsourcing notes)' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Simple products": {
+    "message": "Produits simples",
+    "description": "The label for category 'Simple products' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.One Use Diy Powerbanks": {
+    "message": "Batteries externes artisanales à usage unique",
+    "description": "The label for category 'One Use Diy Powerbanks' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.simple-products-powerbanks": {
+    "message": "Batteries externes",
+    "description": "The label for category 'powerbanks' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Spider": {
+    "message": "Spider",
+    "description": "The label for category 'Spider' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.4. «USB to XT60»": {
+    "message": "4. « USB vers XT60 »",
+    "description": "The label for category '4. «USB to XT60»' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Kyiv-Mohyla Academy": {
+    "message": "Académie Mohyla de Kyiv",
+    "description": "The label for category 'Kyiv-Mohyla Academy' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Full specification": {
+    "message": "Spécification complète",
+    "description": "The label for category 'Full specification' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.3D to print": {
+    "message": "Impression 3D",
+    "description": "The label for category '3D to print' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Team & lab": {
+    "message": "Équipe et laboratoire",
+    "description": "The label for category 'Team & lab' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Project records": {
+    "message": "Archives du projet",
+    "description": "The label for category 'Project records' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Communication": {
+    "message": "Communication",
+    "description": "The label for category 'Communication' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.People and groups": {
+    "message": "Personnes et groupes",
+    "description": "The label for category 'People and groups' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.African guy": {
+    "message": "African guy",
+    "description": "The label for category 'African guy' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.OWL": {
+    "message": "OWL",
+    "description": "The label for category 'OWL' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Potreba": {
+    "message": "Potreba",
+    "description": "The label for category 'Potreba' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.communication-other-notes": {
+    "message": "Autres notes",
+    "description": "The label for category 'Other notes' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Reports": {
+    "message": "Rapports",
+    "description": "The label for category 'Reports' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Status": {
+    "message": "État d’avancement",
+    "description": "The label for category 'Status' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Projects": {
+    "message": "Projets",
+    "description": "The label for category 'Projects' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Plastic Fantastic": {
+    "message": "Plastic Fantastic",
+    "description": "The label for category 'Plastic Fantastic' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Contributors": {
+    "message": "Contributeurs",
+    "description": "The label for category 'Contributors' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Mr.S": {
+    "message": "Mr.S",
+    "description": "The label for category 'Mr.S' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.reports-tasks": {
+    "message": "Tâches",
+    "description": "The label for category 'Tasks' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Raw notes": {
+    "message": "Notes brutes",
+    "description": "The label for category 'Raw notes' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.reports-powerbanks": {
+    "message": "Batteries externes",
+    "description": "The label for category 'Powerbanks' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.wires": {
+    "message": "Câbles",
+    "description": "The label for category 'Wires' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Orders": {
+    "message": "Commandes",
+    "description": "The label for category 'Orders' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Reference": {
+    "message": "Référence",
+    "description": "The label for category 'Reference' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Maintainers": {
+    "message": "Mainteneurs",
+    "description": "The label for category 'Maintainers' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.doc.General case concept": {
+    "message": "Concept général de la mallette",
+    "description": "The label for the doc item 'General case concept' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/main-concept/case-general-concept"
+  },
+  "sidebar.tutorialSidebar.doc.Pros and cons": {
+    "message": "Avantages et inconvénients",
+    "description": "The label for the doc item 'Pros and cons' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/pros-cons/pros-and-cons"
+  },
+  "sidebar.tutorialSidebar.doc.Case for our work": {
+    "message": "Mallette pour notre travail",
+    "description": "The label for the doc item 'Case for our work' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/empty-case/case-for-our-work"
+  },
+  "sidebar.tutorialSidebar.doc.False lid": {
+    "message": "Faux couvercle",
+    "description": "The label for the doc item 'False lid' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/falsh-line/false-lid"
+  },
+  "sidebar.tutorialSidebar.doc.Physicist box tools": {
+    "message": "Outils de la caisse du physicien",
+    "description": "The label for the doc item 'Physicist box tools' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/tool-box/physicist-box-tools"
+  },
+  "sidebar.tutorialSidebar.doc.LiFePO4 instead of Li-ion": {
+    "message": "LiFePO4 au lieu du Li-ion",
+    "description": "The label for the doc item 'LiFePO4 instead of Li-ion' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/akb/lifepo4-instead-of-li-ion"
+  },
+  "sidebar.tutorialSidebar.doc.SJ workflow batteries": {
+    "message": "Batteries : processus SJ",
+    "description": "The label for the doc item 'SJ workflow batteries' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/batteries/MrS-workflow-batteries"
+  },
+  "sidebar.tutorialSidebar.doc.batteries-notes-batteries2": {
+    "message": "Batteries",
+    "description": "The label for the doc item 'Batteries' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/batteries2/Batteries"
+  },
+  "sidebar.tutorialSidebar.doc.Hoverboard batteries": {
+    "message": "Batteries de hoverboard",
+    "description": "The label for the doc item 'Hoverboard batteries' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/batteries/hoverboard/hoverboard batteries2 "
+  },
+  "sidebar.tutorialSidebar.doc.Charge and discharge control": {
+    "message": "Contrôle de la charge et de la décharge",
+    "description": "The label for the doc item 'Charge and discharge control' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/charge-control/charge-discharge-control"
+  },
+  "sidebar.tutorialSidebar.doc.Charging LiPo batteries in the field": {
+    "message": "Recharger des batteries LiPo sur le terrain",
+    "description": "The label for the doc item 'Charging LiPo batteries in the field' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/field-charging/charging-lipo-batteries-in-the-field-for-fpv-drone"
+  },
+  "sidebar.tutorialSidebar.doc.Charger for the box": {
+    "message": "Chargeur pour la caisse",
+    "description": "The label for the doc item 'Charger for the box' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/charger/Charger for the Box"
+  },
+  "sidebar.tutorialSidebar.doc.Battery charger": {
+    "message": "Chargeur de batterie",
+    "description": "The label for the doc item 'Battery charger' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/charger-for-batteries/battery-charger"
+  },
+  "sidebar.tutorialSidebar.doc.QC 3 charging boards": {
+    "message": "Cartes de recharge QC 3",
+    "description": "The label for the doc item 'QC 3 charging boards' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/quick-charge-boards/qc3-charging-boards"
+  },
+  "sidebar.tutorialSidebar.doc.Output sockets": {
+    "message": "Prises de sortie",
+    "description": "The label for the doc item 'Output sockets' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/sockets/output-sockets"
+  },
+  "sidebar.tutorialSidebar.doc.DC car inverter": {
+    "message": "Convertisseur DC pour voiture",
+    "description": "The label for the doc item 'DC car inverter' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/dc-car-inventor/DC-Car-Invertor"
+  },
+  "sidebar.tutorialSidebar.doc.Cooling": {
+    "message": "Refroidissement",
+    "description": "The label for the doc item 'Cooling' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/cooling/cooling"
+  },
+  "sidebar.tutorialSidebar.doc.Solar addon (low level)": {
+    "message": "Module solaire (bas niveau)",
+    "description": "The label for the doc item 'Solar addon (low level)' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/solar-addon/ExportBlock-29eb8653-2184-4544-a8cd-9937f68f2b95-Part-1/Solar addon - Low Level 2282d71d80698035a13cc489b5f9d43e"
+  },
+  "sidebar.tutorialSidebar.doc.Vadim, 25.04.25": {
+    "message": "Vadim, 25.04.25",
+    "description": "The label for the doc item 'Vadim, 25.04.25' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/vadim/vadim-25-04-25"
+  },
+  "sidebar.tutorialSidebar.doc.Vitaliy notes": {
+    "message": "Notes de Vitaliy",
+    "description": "The label for the doc item 'Vitaliy notes' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/vit-main/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Filin": {
+    "message": "Filin",
+    "description": "The label for the doc item 'Filin' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/filin/Filin "
+  },
+  "sidebar.tutorialSidebar.doc.Competitors": {
+    "message": "Concurrents",
+    "description": "The label for the doc item 'Competitors' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/competitors/Competitors "
+  },
+  "sidebar.tutorialSidebar.doc.Inverters for different use cases": {
+    "message": "Convertisseurs pour différents usages",
+    "description": "The label for the doc item 'Inverters for different use cases' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/inventors/Inventors For Different Use Cases"
+  },
+  "sidebar.tutorialSidebar.doc.GitShop": {
+    "message": "GitShop",
+    "description": "The label for the doc item 'GitShop' in sidebar 'tutorialSidebar', linking to the doc charging-station/notes/gitshop/GitShop"
+  },
+  "sidebar.tutorialSidebar.doc.outsourcing-powerbank": {
+    "message": "Batterie externe",
+    "description": "The label for the doc item 'Powerbank' in sidebar 'tutorialSidebar', linking to the doc outsourcing-engineering/powerbank/reamd"
+  },
+  "sidebar.tutorialSidebar.doc.Partners and members": {
+    "message": "Partenaires et membres",
+    "description": "The label for the doc item 'Partners and members' in sidebar 'tutorialSidebar', linking to the doc team/partners-and-members"
+  },
+  "sidebar.tutorialSidebar.doc.Our lab": {
+    "message": "Notre laboratoire",
+    "description": "The label for the doc item 'Our lab' in sidebar 'tutorialSidebar', linking to the doc team/our-lab/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Communication links": {
+    "message": "Liens de communication",
+    "description": "The label for the doc item 'Communication links' in sidebar 'tutorialSidebar', linking to the doc communication/intro"
+  },
+  "sidebar.tutorialSidebar.doc.List to give away": {
+    "message": "Liste à distribuer",
+    "description": "The label for the doc item 'List to give away' in sidebar 'tutorialSidebar', linking to the doc communication/list-to-give-away"
+  },
+  "sidebar.tutorialSidebar.doc.Offer to physicist": {
+    "message": "Offre au physicien",
+    "description": "The label for the doc item 'Offer to physicist' in sidebar 'tutorialSidebar', linking to the doc communication/Starting-Physicist-to-shine/Offer to physicist"
+  },
+  "sidebar.tutorialSidebar.doc.Lighthouse / delivery notes": {
+    "message": "Lighthouse / notes de livraison",
+    "description": "The label for the doc item 'Lighthouse / delivery notes' in sidebar 'tutorialSidebar', linking to the doc communication/lighthouse/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Email workflow: HackerNoon to LLazyEmail": {
+    "message": "Processus e-mail : de HackerNoon à LLazyEmail",
+    "description": "The label for the doc item 'Email workflow: HackerNoon to LLazyEmail' in sidebar 'tutorialSidebar', linking to the doc communication/newsletters/readme"
+  },
+  "sidebar.tutorialSidebar.doc.Mavic box order, April 10th": {
+    "message": "Commande de caisse Mavic, 10 avril",
+    "description": "The label for the doc item 'Mavic box order, April 10th' in sidebar 'tutorialSidebar', linking to the doc orders/MAVIC-BOX-April-10th"
+  },
+  "sidebar.tutorialSidebar.doc.Order 1: devices to purchase from Alibaba": {
+    "message": "Commande 1 : appareils à acheter sur Alibaba",
+    "description": "The label for the doc item 'Order 1: devices to purchase from Alibaba' in sidebar 'tutorialSidebar', linking to the doc orders/order-1/devices-to-purchase-from-alibaba"
+  },
+  "sidebar.tutorialSidebar.doc.Owl supply list, 2025-06-01": {
+    "message": "Liste de fournitures Owl, 2025-06-01",
+    "description": "The label for the doc item 'Owl supply list, 2025-06-01' in sidebar 'tutorialSidebar', linking to the doc orders/owl-supply-list-2025-06-01"
+  },
+  "sidebar.tutorialSidebar.doc.Orders / notes": {
+    "message": "Commandes / notes",
+    "description": "The label for the doc item 'Orders / notes' in sidebar 'tutorialSidebar', linking to the doc orders/something"
+  },
+  "sidebar.tutorialSidebar.doc.Needed for purchase": {
+    "message": "À acheter",
+    "description": "The label for the doc item 'Needed for purchase' in sidebar 'tutorialSidebar', linking to the doc orders/we-need-it"
+  },
+  "sidebar.tutorialSidebar.doc.glossary": {
+    "message": "Glossaire",
+    "description": "The label for the doc item 'Glossary' in sidebar 'tutorialSidebar', linking to the doc glossary"
+  },
+  "sidebar.tutorialSidebar.doc.feedback": {
+    "message": "Commentaires",
+    "description": "The label for the doc item 'Feedback' in sidebar 'tutorialSidebar', linking to the doc feedback"
+  },
+  "sidebar.tutorialSidebar.doc.all-pages": {
+    "message": "Toutes les pages",
+    "description": "The label for the doc item 'All pages' in sidebar 'tutorialSidebar', linking to the doc pages-index"
+  }
+}

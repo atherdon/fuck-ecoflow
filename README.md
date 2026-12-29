@@ -53,28 +53,28 @@ Node.js **>= 26.13.1** (`engines` in `package.json`, pinned in `.nvmrc`; CI jobs
 
 ### Scripts
 
-| Command                                     | Description                                                                                            |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| `npm start`                                 | Dev server                                                                                             |
-| `npm run build`                             | Production build                                                                                       |
-| `npm run check:media`                       | Media guardrails                                                                                       |
-| `npm run check:naming`                      | Naming conventions                                                                                     |
-| `npm run optimize:media`                    | Optimize doc media (sharp)                                                                             |
-| `npm run check:images`                      | Report markdown image refs whose files are missing (report-only; `-- --strict` exits 1, as CI runs it) |
-| `npm run format:check`                      | Prettier check (`npm run format` to fix)                                                               |
-| `npm run generate:docs-index`               | Regenerate `docs/pages-index.md` (CI does this on `main`)                                              |
-| `npm run changelog`                         | Regenerate `CHANGELOG.md` (CI does this on `main`)                                                     |
-| `npm run write-translations -- --locale uk` | Add new UI strings to `i18n/uk/*.json`                                                                 |
-| `npm run i18n:sync-uk`                      | Copy the Ukrainian pages from `docs/` into the uk locale (`-- --check` reports stale copies)           |
-| `npm run check:i18n`                        | uk copies up to date, no orphan uk files, translations list matches the files (CI: i18n workflow)      |
+| Command                                     | Description                                                                                             |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `npm start`                                 | Dev server                                                                                              |
+| `npm run build`                             | Production build                                                                                        |
+| `npm run check:media`                       | Media guardrails                                                                                        |
+| `npm run check:naming`                      | Naming conventions                                                                                      |
+| `npm run optimize:media`                    | Optimize doc media (sharp)                                                                              |
+| `npm run check:images`                      | Report markdown image refs whose files are missing (report-only; `-- --strict` exits 1, as CI runs it)  |
+| `npm run format:check`                      | Prettier check (`npm run format` to fix)                                                                |
+| `npm run generate:docs-index`               | Regenerate `docs/pages-index.md` (CI does this on `main`)                                               |
+| `npm run changelog`                         | Regenerate `CHANGELOG.md` (CI does this on `main`)                                                      |
+| `npm run write-translations -- --locale uk` | Add new UI strings to `i18n/uk/*.json` (use `--locale fr` for `i18n/fr/*.json`)                         |
+| `npm run i18n:sync-uk`                      | Copy the Ukrainian pages from `docs/` into the uk locale (`-- --check` reports stale copies)            |
+| `npm run check:i18n`                        | uk copies up to date, no orphan uk or fr files, translations list matches the files (CI: i18n workflow) |
 
 ## Languages
 
-The site is built in English (default, `/fuck-ecoflow/`) and Ukrainian (`/fuck-ecoflow/uk/`). `npm start -- --locale uk` runs the Ukrainian dev server. See [Translations](docs/maintainers/translations.md) for how to add or update a translation.
+The site is built in English (default, `/fuck-ecoflow/`), Ukrainian (`/fuck-ecoflow/uk/`) and French (`/fuck-ecoflow/fr/`). `npm start -- --locale uk` or `npm start -- --locale fr` runs the dev server for one translated locale. See [Translations](docs/maintainers/translations.md) for how to add or update a translation.
 
-The **homepage** (`src/pages/index.js` + `src/pages/index.module.css`) follows a full-bleed hero, mission, explore-cards, principles, architecture, and closing layout, with an embedded `HomepageSearch` bar (`src/components/HomepageSearch/`) that queries the built-in local search index at `/search` (and `/uk/search`). Its Ukrainian strings live in `i18n/uk/code.json`.
+The **homepage** (`src/pages/index.js` + `src/pages/index.module.css`) follows a full-bleed hero, mission, explore-cards, principles, architecture, and closing layout, with an embedded `HomepageSearch` bar (`src/components/HomepageSearch/`) that queries the built-in local search index at `/search` (and `/uk/search`, `/fr/search`). Its Ukrainian and French strings live in `i18n/uk/code.json` and `i18n/fr/code.json`.
 
-The **Start here** page (`docs/intro.md`, Ukrainian: `i18n/uk/docusaurus-plugin-content-docs/current/intro.md`) is a landing page: a short overview with a photo of a completed case, quick links, a "Start here based on what you need" guide, and cards with a one-line description for every section. Its layout (hero, action buttons, card grids) is styled by the `.intro-*` classes at the end of `src/css/custom.css`, which follow the light and dark theme and stack into one column on phones. Both language versions keep the same structure and the same links; when you edit one, update the other.
+The **Start here** page (`docs/intro.md`, Ukrainian: `i18n/uk/docusaurus-plugin-content-docs/current/intro.md`, French: `i18n/fr/docusaurus-plugin-content-docs/current/intro.md`) is a landing page: a short overview with a photo of a completed case, quick links, a "Start here based on what you need" guide, and cards with a one-line description for every section. Its layout (hero, action buttons, card grids) is styled by the `.intro-*` classes at the end of `src/css/custom.css`, which follow the light and dark theme and stack into one column on phones. All language versions keep the same structure and the same links; when you edit one, update the others.
 
 ## Git LFS
 
@@ -127,6 +127,6 @@ The sidebar is defined explicitly in [`sidebars.js`](./sidebars.js) (it is no lo
 | Project records                   | Communication (People and groups / Other notes), Reports, Orders                                                                                                                                                                                                                         |
 | Reference                         | Glossary, Feedback, All pages, Maintainers                                                                                                                                                                                                                                               |
 
-The top menu follows the same order (Start here, Problem, Charging station, Team & lab, All pages), and the footer adds a **Project records** column. Ukrainian labels for the new groups and renamed entries are in `i18n/uk/docusaurus-plugin-content-docs/current.json`, `navbar.json`, and `footer.json`.
+The top menu follows the same order (Start here, Problem, Charging station, Team & lab, All pages), and the footer adds a **Project records** column. Ukrainian and French labels for the new groups and renamed entries are in `i18n/uk/` and `i18n/fr/` (`docusaurus-plugin-content-docs/current.json`, `navbar.json`, and `footer.json`).
 
 When you add a page, add it to `sidebars.js` as well: a doc that is not listed there still builds, but it does not appear in the sidebar. A doc's own `sidebar_label` in front matter wins over a label set in `sidebars.js`. A category that links to its folder's landing page lists its children explicitly, so the landing page is not repeated as a child entry.

@@ -1,0 +1,619 @@
+{
+  "homepage.explore.startHere.title": {
+    "message": "Commencer ici"
+  },
+  "homepage.explore.startHere.desc": {
+    "message": "Ce qu’est le projet de mallette de recharge de terrain, pourquoi il existe et comment s’orienter dans la documentation."
+  },
+  "homepage.explore.station.title": {
+    "message": "Station de recharge"
+  },
+  "homepage.explore.station.desc": {
+    "message": "Vue d’ensemble de la construction principale, feuille de route des versions, tâches ouvertes et notes techniques de travail."
+  },
+  "homepage.explore.spec.title": {
+    "message": "Spécification seule"
+  },
+  "homepage.explore.spec.desc": {
+    "message": "Exigences principales de la mallette 02 : batterie 60 Ah, 3 tablettes, supports 10 pouces, câble 220 V amovible et ports Type-C."
+  },
+  "homepage.explore.cases.title": {
+    "message": "Mallettes terminées"
+  },
+  "homepage.explore.cases.desc": {
+    "message": "Les assemblages qui existent déjà — mallette 0, mallette 01, mallette 02 et mallette 03 — avec des photos du terrain et de l’atelier."
+  },
+  "homepage.explore.wbVsEcoflow.title": {
+    "message": "White box contre EcoFlow"
+  },
+  "homepage.explore.wbVsEcoflow.desc": {
+    "message": "Comparaisons sur le terrain entre une mallette de recharge artisanale robuste et les stations EcoFlow du commerce."
+  },
+  "homepage.explore.team.title": {
+    "message": "Équipe et laboratoire"
+  },
+  "homepage.explore.team.desc": {
+    "message": "Les personnes, les organisations partenaires et les ateliers répartis derrière le projet."
+  },
+  "homepage.explore.inspiration.title": {
+    "message": "Inspiration et projets annexes"
+  },
+  "homepage.explore.inspiration.desc": {
+    "message": "Démontages Antey Energy, petits projets de terrain simples et conceptions de référence extérieures."
+  },
+  "homepage.explore.allPages.title": {
+    "message": "Toutes les pages"
+  },
+  "homepage.explore.allPages.desc": {
+    "message": "Index complet de toutes les pages de documentation en anglais, en ukrainien et en français."
+  },
+  "homepage.principle.openWork.title": {
+    "message": "Ouvrir et travailler"
+  },
+  "homepage.principle.openWork.text": {
+    "message": "Tablettes, batteries et câbles sont réunis dans une seule mallette : ouvrez le couvercle et commencez à travailler."
+  },
+  "homepage.principle.evacuate.title": {
+    "message": "Évacuation plus rapide"
+  },
+  "homepage.principle.evacuate.text": {
+    "message": "Plus facile à porter à la main jusqu’à la position, et plus rapide à évacuer quand un point est pris sous le feu."
+  },
+  "homepage.principle.repair.title": {
+    "message": "Réparable sur le terrain"
+  },
+  "homepage.principle.repair.text": {
+    "message": "Des composants standard, un câble 220 V amovible et des ports protégés que les équipes peuvent réparer elles-mêmes."
+  },
+  "homepage.principle.openDocs.title": {
+    "message": "Documenté en accès libre"
+  },
+  "homepage.principle.openDocs.text": {
+    "message": "Notes de travail, spécifications, mallettes terminées et enseignements partagés en anglais, en ukrainien et en français."
+  },
+  "homepage.platform.cases.title": {
+    "message": "Mallettes de recharge de terrain"
+  },
+  "homepage.platform.cases.text": {
+    "message": "Du prototype de la mallette 0 aux assemblages terminés des mallettes 01 à 03, qui alimentent des ordinateurs portables, des radiocommandes et trois tablettes à la fois."
+  },
+  "homepage.platform.modular.title": {
+    "message": "Modularité white box"
+  },
+  "homepage.platform.modular.text": {
+    "message": "Packs de batteries, convertisseurs et modules de distribution séparés, pour remplacer une pièce endommagée au lieu de toute une station scellée."
+  },
+  "homepage.platform.companion.title": {
+    "message": "Autres projets et pièces 3D"
+  },
+  "homepage.platform.companion.text": {
+    "message": "Travaux connexes d’ingénierie externalisée, supports imprimés en 3D et petits outils de terrain suivis à côté de la station principale."
+  },
+  "homepage.title": {
+    "message": "Mallettes de recharge de terrain"
+  },
+  "homepage.description": {
+    "message": "Documentation sur des mallettes de recharge de terrain robustes, conçues pour que les positions de drones et de reconnaissance ne dépendent plus d’EcoFlow."
+  },
+  "homepage.hero.aria": {
+    "message": "Présentation de Fuck Ecoflow"
+  },
+  "homepage.hero.imageAlt": {
+    "message": "Mallette de recharge de terrain ouverte en extérieur, à côté d’un ordinateur portable et d’une radiocommande de drone"
+  },
+  "homepage.hero.headline": {
+    "message": "Ouvrez le couvercle de la mallette — et vous êtes prêt à travailler."
+  },
+  "homepage.intro": {
+    "message": "Documentation d’une mallette de recharge robuste — une caisse que l’on ouvre pour commencer à travailler — afin que les positions sur le terrain puissent recharger tablettes et batteries sans dépendre de stations EcoFlow coûteuses, difficiles à acheminer et encore plus difficiles à évacuer."
+  },
+  "homepage.button.startHere": {
+    "message": "Commencer ici"
+  },
+  "homepage.button.specification": {
+    "message": "Spécification seule"
+  },
+  "homepage.button.whyThisExists": {
+    "message": "Pourquoi ce projet existe"
+  },
+  "homepage.mission.eyebrow": {
+    "message": "Pourquoi ce projet existe"
+  },
+  "homepage.mission.title": {
+    "message": "Conçu pour les positions de terrain, pas pour les salons."
+  },
+  "homepage.mission.body": {
+    "message": "Les stations d’énergie du commerce achetées par les bénévoles sont chères, lourdes à porter sur une kill zone de 17 km et difficiles à évacuer quand une position est repérée. Regrouper batteries, chargeurs, tablettes et câbles dans une seule mallette robuste accélère le déploiement et le repli."
+  },
+  "homepage.mission.cta": {
+    "message": "Lire l’exposé du problème"
+  },
+  "homepage.mission.imageAlt": {
+    "message": "Boîtier de mallette de recharge et plateau métallique intérieur sur un établi"
+  },
+  "homepage.explore.eyebrow": {
+    "message": "Commencer l’exploration"
+  },
+  "homepage.explore.title": {
+    "message": "Une documentation pensée pour ceux qui construisent"
+  },
+  "homepage.explore.body": {
+    "message": "Accédez directement au contexte du problème, à la spécification principale, aux assemblages terminés ou aux comparaisons de terrain."
+  },
+  "homepage.principles.eyebrow": {
+    "message": "Principes"
+  },
+  "homepage.principles.title": {
+    "message": "Ce que vise chaque mallette de terrain"
+  },
+  "homepage.platform.eyebrow": {
+    "message": "Architecture"
+  },
+  "homepage.platform.title": {
+    "message": "Un kit de travail, pas un boîtier grand public scellé"
+  },
+  "homepage.platform.body": {
+    "message": "Du premier prototype de la mallette 0 aux assemblages de terrain terminés, chaque élément de l’installation est documenté pour que les unités et les ateliers de bénévoles puissent l’adapter."
+  },
+  "homepage.closing.title": {
+    "message": "Prêt à vous lancer ?"
+  },
+  "homepage.closing.body": {
+    "message": "Commencez par le guide principal, parcourez toutes les pages du site ou passez de l’anglais à l’ukrainien ou au français dans la barre de navigation."
+  },
+  "homepage.closing.cta.start": {
+    "message": "Commencer ici"
+  },
+  "homepage.closing.cta.allPages": {
+    "message": "Toutes les pages"
+  },
+  "homepageSearch.chip.ecoflow.label": {
+    "message": "EcoFlow"
+  },
+  "homepageSearch.chip.ecoflow.query": {
+    "message": "ecoflow"
+  },
+  "homepageSearch.chip.case02.label": {
+    "message": "Mallette 02"
+  },
+  "homepageSearch.chip.case02.query": {
+    "message": "case 02"
+  },
+  "homepageSearch.chip.spec.label": {
+    "message": "Spécification"
+  },
+  "homepageSearch.chip.spec.query": {
+    "message": "specification"
+  },
+  "homepageSearch.chip.antey.label": {
+    "message": "Antey Energy"
+  },
+  "homepageSearch.chip.antey.query": {
+    "message": "antey"
+  },
+  "homepageSearch.chip.battery.label": {
+    "message": "60 Ah"
+  },
+  "homepageSearch.chip.battery.query": {
+    "message": "60ah"
+  },
+  "homepageSearch.label": {
+    "message": "Rechercher dans la documentation Fuck Ecoflow"
+  },
+  "homepageSearch.placeholder": {
+    "message": "Rechercher des mallettes, spécifications, notes EcoFlow, batteries…"
+  },
+  "homepageSearch.submit": {
+    "message": "Rechercher"
+  },
+  "homepageSearch.tryLabel": {
+    "message": "Essayez"
+  },
+  "homepageSearch.shortcutHint": {
+    "message": "ou appuyez sur Ctrl/⌘ + K dans la documentation"
+  },
+  "languageNotice.en.translated": {
+    "message": "This page is also available in Ukrainian."
+  },
+  "languageNotice.en.ukrainianOnly": {
+    "message": "This page is written in Ukrainian. There is no English version yet."
+  },
+  "languageNotice.uk.translated": {
+    "message": "This page is also available in English."
+  },
+  "languageNotice.uk.notTranslated": {
+    "message": "This page has no Ukrainian version yet, so the original is shown."
+  },
+  "theme.NotFound.title": {
+    "message": "Page introuvable",
+    "description": "The title of the 404 page"
+  },
+  "notFound.intro": {
+    "message": "Cette adresse ne correspond à aucune page de ce site. Ces points de départ peuvent vous aider :"
+  },
+  "notFound.link.startHere": {
+    "message": "Commencer ici"
+  },
+  "notFound.link.glossary": {
+    "message": "Glossaire"
+  },
+  "notFound.link.chargingStation": {
+    "message": "Station de recharge"
+  },
+  "notFound.link.problemStatement": {
+    "message": "Exposé du problème"
+  },
+  "notFound.link.team": {
+    "message": "Équipe"
+  },
+  "notFound.link.reports": {
+    "message": "Rapports"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Cette page a planté.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Retour au début de la page",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archive",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archive",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Pagination de la liste des articles du blog",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Nouvelles entrées",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Anciennes entrées",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Pagination des articles du blog",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Article plus récent",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Article plus ancien",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Voir tous les tags",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Fil d'Ariane",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "mode système",
+    "description": "The name for the system color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "mode clair",
+    "description": "The name for the light color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "mode sombre",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Basculer entre le mode sombre et clair (actuellement {mode})",
+    "description": "The ARIA label for the color mode toggle"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Pages de documentation",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Précédent",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Suivant",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "Un document tagué|{count} documents tagués",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} avec \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Version: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Ceci est la documentation de la prochaine version {versionLabel} de {siteTitle}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Ceci est la documentation de {siteTitle} {versionLabel}, qui n'est plus activement maintenue.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Pour une documentation à jour, consultez la {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "dernière version",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Éditer cette page",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Lien direct vers {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " le {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " par {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Dernière mise à jour{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Versions",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tags :",
+    "description": "The label alongside a tag list"
+  },
+  "theme.admonition.caution": {
+    "message": "attention",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "danger",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "info",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "remarque",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "astuce",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "attention",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Fermer",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Navigation article de blog récent",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Développer la catégorie '{label}' de la barre latérale",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Réduire la catégorie '{label}' de la barre latérale",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(s’ouvre dans un nouvel onglet)",
+    "description": "The ARIA label for the external link icon"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Navigation principale",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.NotFound.p1": {
+    "message": "Nous n'avons pas trouvé ce que vous recherchez.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Veuillez contacter le propriétaire du site qui vous a lié à l'URL d'origine et leur faire savoir que leur lien est cassé.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Langues",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Sur cette page",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "Une minute de lecture|{readingTime} minutes de lecture",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Copier",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "Copié",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Copier le code",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Lire plus",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "En savoir plus sur {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Activer/désactiver le retour à la ligne",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Page d'accueil",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Réduire le menu latéral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Réduire le menu latéral",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Barre latérale de la documentation",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Fermer la barre de navigation",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Retour au menu principal",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Ouvrir/fermer la barre de navigation",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Développer la liste déroulante",
+    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Réduire la liste déroulante",
+    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Déplier le menu latéral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Déplier le menu latéral",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Résultats de recherche pour « {query} »",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Rechercher dans la documentation",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Partout"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 document trouvé|{count} documents trouvés",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Aucun document trouvé",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Aucun résultat"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Voir tous les résultats en dehors de « {context} »"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Voir tous les résultats dans « {context} »"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Voir tous les résultats"
+  },
+  "theme.SearchBar.label": {
+    "message": "Rechercher",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Un article|{count} articles",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} tagués avec « {tagName} »",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Auteurs",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Voir tous les auteurs",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Cet auteur n’a encore écrit aucun article.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Page non répertoriée",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Cette page n'est pas répertoriée. Les moteurs de recherche ne l'indexeront pas, et seuls les utilisateurs ayant un lien direct peuvent y accéder.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Page brouillon",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Cette page est un brouillon. Elle n’est visible qu’en développement et sera exclue de la version de production.",
+    "description": "The draft content banner message"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 élément|{count} éléments",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Réessayer",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Aller au contenu principal",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tags",
+    "description": "The title of the tag list page"
+  },
+  "languageNotice.fr.translated": {
+    "message": "Cette page est aussi disponible en anglais."
+  },
+  "languageNotice.fr.notTranslated": {
+    "message": "Cette page n’a pas encore de version française, l’original est donc affiché."
+  },
+  "languageNotice.alsoFrench": {
+    "message": "Cette page est aussi disponible en français."
+  }
+}

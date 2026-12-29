@@ -244,7 +244,7 @@ export default function Home() {
       description: translate({
         id: 'homepage.explore.allPages.desc',
         message:
-          'Complete index of every documentation page across English and Ukrainian.',
+          'Complete index of every documentation page across English, Ukrainian and French.',
       }),
       to: '/docs/pages-index',
       icon: 'list',
@@ -293,7 +293,7 @@ export default function Home() {
       text: translate({
         id: 'homepage.principle.openDocs.text',
         message:
-          'Working notes, specs, completed cases, and lessons learned shared in English and Ukrainian.',
+          'Working notes, specs, completed cases, and lessons learned shared in English, Ukrainian and French.',
       }),
     },
   ];
@@ -541,7 +541,7 @@ export default function Home() {
           <p className={styles.closingBody}>
             <Translate id="homepage.closing.body">
               Start with the main guide, browse every page on the site, or
-              switch between English and Ukrainian in the navbar.
+              switch between English, Ukrainian and French in the navbar.
             </Translate>
           </p>
           <div className={styles.ctaRow}>

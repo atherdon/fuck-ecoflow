@@ -54,5 +54,9 @@
   "link.item.label.Orders": {
     "message": "Замовлення",
     "description": "The label of footer link with label=Orders linking to /docs/orders"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 atherdon. Створено за допомогою Docusaurus.",
+    "description": "The footer copyright"
   }
 }

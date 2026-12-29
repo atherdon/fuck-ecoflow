@@ -22,7 +22,7 @@ Use the search box in the header when you are looking for a person, a part, or a
 
 ## Languages
 
-Some pages are in Ukrainian, some in English, and some mix both. Use the language switcher in the header to move between English and Ukrainian. Where a translation exists, the same URL is served in the other language; otherwise the original is shown.
+Some pages are in Ukrainian, some in English, and some mix both. Use the language switcher in the header to move between English, Ukrainian and French. Where a translation exists, the same URL is served in the other language; otherwise the original is shown.
 
 ## What the main sections are for
 

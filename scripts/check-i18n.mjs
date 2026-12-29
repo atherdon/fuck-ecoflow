@@ -1,14 +1,21 @@
 #!/usr/bin/env node
 /**
- * Structural checks for the Ukrainian (uk) docs locale.
+ * Structural checks for the translated docs locales: Ukrainian (uk) and
+ * French (fr).
  *
- * 1. Every Markdown file under i18n/uk/docusaurus-plugin-content-docs/current/
- *    has a page at the same path in docs/. Docusaurus silently ignores a uk
- *    file without one, so its text would never be published.
- * 2. Every entry in scripts/i18n-uk-docs.json "translations" has both the
- *    English page in docs/ and its Ukrainian file in i18n/uk/.
+ * For every locale in i18n/ (uk, fr):
+ * 1. Every Markdown file under i18n/<locale>/docusaurus-plugin-content-docs/current/
+ *    has a page at the same path in docs/. Docusaurus silently ignores a
+ *    translated file without one, so its text would never be published.
+ *
+ * For Ukrainian (scripts/i18n-uk-docs.json):
+ * 2. Every entry in "translations" has both the English page in docs/ and its
+ *    Ukrainian file in i18n/uk/.
  * 3. A page is not listed both as a Ukrainian-only copy ("pages") and as a
  *    translation.
+ *
+ * French pages are translations only: untranslated pages fall back to docs/,
+ * and the Ukrainian-only pages are not copied into i18n/fr.
  *
  * Run with: npm run check:i18n (also runs `npm run i18n:sync-uk -- --check`).
  */
@@ -17,10 +24,9 @@ import path from 'node:path';
 
 const root = process.cwd();
 const docsRoot = path.join(root, 'docs');
-const ukRoot = path.join(
-  root,
-  'i18n/uk/docusaurus-plugin-content-docs/current',
-);
+const localeRoot = (locale) =>
+  path.join(root, 'i18n', locale, 'docusaurus-plugin-content-docs/current');
+const ukRoot = localeRoot('uk');
 const { pages = [], translations = [] } = JSON.parse(
   fs.readFileSync(path.join(root, 'scripts/i18n-uk-docs.json'), 'utf8'),
 );
@@ -36,14 +42,21 @@ function walk(dir) {
 
 const problems = [];
 
-for (const file of walk(ukRoot)) {
-  const relative = path.relative(ukRoot, file).split(path.sep).join('/');
-  if (!fs.existsSync(path.join(docsRoot, relative))) {
-    problems.push(
-      `orphan uk file (no docs/${relative}, so it is never published): ${path.relative(root, file)}`,
-    );
+function checkOrphans(locale) {
+  const dir = localeRoot(locale);
+  const files = walk(dir);
+  for (const file of files) {
+    const relative = path.relative(dir, file).split(path.sep).join('/');
+    if (!fs.existsSync(path.join(docsRoot, relative))) {
+      problems.push(
+        `orphan ${locale} file (no docs/${relative}, so it is never published): ${path.relative(root, file)}`,
+      );
+    }
   }
+  return files.length;
 }
+
+checkOrphans('uk');
 
 const listed = new Set(pages);
 for (const { page } of translations) {
@@ -60,11 +73,24 @@ for (const { page } of translations) {
   }
 }
 
+const otherLocales = fs.existsSync(path.join(root, 'i18n'))
+  ? fs
+      .readdirSync(path.join(root, 'i18n'), { withFileTypes: true })
+      .filter((entry) => entry.isDirectory() && entry.name !== 'uk')
+      .map((entry) => entry.name)
+      .sort()
+  : [];
+const otherCounts = otherLocales.map(
+  (locale) => `${checkOrphans(locale)} ${locale} file(s)`,
+);
+
 if (problems.length) {
   console.error(problems.map((problem) => `- ${problem}`).join('\n'));
   console.error(`\n${problems.length} i18n problem(s) found.`);
   process.exit(1);
 }
 console.log(
-  `i18n structure OK: ${walk(ukRoot).length} uk file(s), ${translations.length} translation(s).`,
+  `i18n structure OK: ${walk(ukRoot).length} uk file(s), ${translations.length} translation(s)${
+    otherCounts.length ? `, ${otherCounts.join(', ')}` : ''
+  }.`,
 );
