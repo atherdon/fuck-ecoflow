@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(communication): add section headings to the Fine answer page [`#250`](https://github.com/atherdon/fuck-ecoflow/pull/250)
+- docs(communication): add section headings to the Situation update page [`#249`](https://github.com/atherdon/fuck-ecoflow/pull/249)
+- docs(communication): split the Kakhovka dam story into sections [`#247`](https://github.com/atherdon/fuck-ecoflow/pull/247)
+- docs(newsletters): turn bare reference URLs into labelled links [`#246`](https://github.com/atherdon/fuck-ecoflow/pull/246)
+- docs(communication): split the FLMan letter into sections and a list [`#245`](https://github.com/atherdon/fuck-ecoflow/pull/245)
+- docs(raw notes): group Raw note 2 into sections for easier reading [`#244`](https://github.com/atherdon/fuck-ecoflow/pull/244)
 - docs(spider): gallery for the Spider photos and labelled video links (EN + UK) [`#243`](https://github.com/atherdon/fuck-ecoflow/pull/243)
 - docs(spider): show the Spider photo page in a gallery grid [`#240`](https://github.com/atherdon/fuck-ecoflow/pull/240)
 - docs(wire-extenders): group the page into sections, tabulate parts, gallery for photos (EN + UK) [`#242`](https://github.com/atherdon/fuck-ecoflow/pull/242)
@@ -825,6 +831,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`6856c5c`](https://github.com/atherdon/fuck-ecoflow/commit/6856c5c92cd9a694a7cf130cf7a50e0f4715bf43)
 - Update intro.md [`1e688e6`](https://github.com/atherdon/fuck-ecoflow/commit/1e688e606920f7b6345bd45376b3c573c1dea1b8)
 - Add renovate.json [`9f7af52`](https://github.com/atherdon/fuck-ecoflow/commit/9f7af5226f1e30be09fddeb18627fcc04714b6a7)
+- chore(changelog): regenerate after merged pull request [`0f677b8`](https://github.com/atherdon/fuck-ecoflow/commit/0f677b873cf24122ab5acfcb39f473c356648317)
 - chore(changelog): regenerate after merged pull request [`4782266`](https://github.com/atherdon/fuck-ecoflow/commit/4782266255ed9fbdd8a53de23f7ebe8183364d63)
 - chore(changelog): regenerate after merged pull request [`af5ef0a`](https://github.com/atherdon/fuck-ecoflow/commit/af5ef0ab3b82ee5e29124120b8ee2f4fc8f7d259)
 - chore(changelog): regenerate after merged pull request [`6cc70dd`](https://github.com/atherdon/fuck-ecoflow/commit/6cc70ddfd1692b013a9b5c1aed77f9ed9c3aa6d7)
