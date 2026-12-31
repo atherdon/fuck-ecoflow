@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- fix(deps): apply safe npm audit updates to lockfile [`#259`](https://github.com/atherdon/fuck-ecoflow/pull/259)
+- docs: add next-cycle execution plan [`#258`](https://github.com/atherdon/fuck-ecoflow/pull/258)
+- docs(raw notes): add headings to Raw note 3 [`#257`](https://github.com/atherdon/fuck-ecoflow/pull/257)
+- docs(notes): add headings and a results table to the Tsikavo notes [`#256`](https://github.com/atherdon/fuck-ecoflow/pull/256)
+- docs(communication): group the OWL notes under headings [`#255`](https://github.com/atherdon/fuck-ecoflow/pull/255)
 - docs(communication): split the WB BeNeLux side story into sections [`#254`](https://github.com/atherdon/fuck-ecoflow/pull/254)
 - docs(communication): add headings to the volunteers notes [`#253`](https://github.com/atherdon/fuck-ecoflow/pull/253)
 - docs(communication): split the Shotgun with nets request into sections [`#252`](https://github.com/atherdon/fuck-ecoflow/pull/252)
@@ -810,6 +815,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add files via upload [`74c22d8`](https://github.com/atherdon/fuck-ecoflow/commit/74c22d886280cf3ccda1d631f3152b0d1a540cfa)
 - Update readme.md [`92b038a`](https://github.com/atherdon/fuck-ecoflow/commit/92b038a8350f569fdb4bd8cab80b18267a2d60a4)
 - Add files via upload [`0f8441a`](https://github.com/atherdon/fuck-ecoflow/commit/0f8441a33686d23f081d437ae55f07130dd43b2e)
+- chore(changelog): regenerate after merged pull request [`512212f`](https://github.com/atherdon/fuck-ecoflow/commit/512212fbf9343217d4afcff0dfeb123df2ba4eab)
 - chore(changelog): regenerate after merged pull request [`c151266`](https://github.com/atherdon/fuck-ecoflow/commit/c151266fa42285573d52931452cd537c25a05854)
 - chore(docs-index): regenerate all-pages markdown list [`5cb8ebd`](https://github.com/atherdon/fuck-ecoflow/commit/5cb8ebda8a108c7120a485e92b6035976d742d53)
 - chore(changelog): regenerate after merged pull request [`cefcbc6`](https://github.com/atherdon/fuck-ecoflow/commit/cefcbc61464507b712592851579f38738f96eb38)
