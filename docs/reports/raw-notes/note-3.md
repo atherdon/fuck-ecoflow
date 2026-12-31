@@ -3,6 +3,10 @@ sidebar_position: 3
 title: Raw note 3
 ---
 
+# Raw note 3
+
+## Що у нас вже є?
+
 Що у нас вже є?
  - батареї
  - хдуть багато проводків
@@ -12,7 +16,7 @@ title: Raw note 3
 
 ---
 
-English translation
+## English translation
 
 What do we already have?
  - batteries
