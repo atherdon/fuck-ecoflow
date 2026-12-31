@@ -2,17 +2,24 @@
 sidebar_label: Подовжувачі
 ---
 
+import styles from '@site/src/components/SpecShowcase/styles.module.css';
+
 # Подовжувачі для зарядних станцій: 20 подовжувачів + 20 балансирів.
+
+<div className={styles.page}>
+
+## Навіщо потрібні подовжувачі
 
 Наприклад, у мене є зарядні станції для зарядки великих батарей «Вампір». У них дуже короткий кабель живлення та короткий балансир. В умовах війни це дуже незручно. Зараз у мене є 6 таких станцій, а також ще три станції на інших роз’ємах.
 
 Якщо паяти подовжувач, то треба замовляти компоненти з трьох різних магазинів, чекати, поки все прийде на Нову пошту, а вже потім паяти.
 
-Я можу одразу зараз забрати собі 12 таких подовжувачів для живлення та балансирів. І вони одразу будуть у мене в роботі. 
+## Скільки потрібно
 
-А можна, наприклад, зробити 20 штук, а залишки роздати в інші підрозділи, де теж є «Вампіри».
+- Я можу одразу зараз забрати собі 12 таких подовжувачів для живлення та балансирів. І вони одразу будуть у мене в роботі.
+- А можна, наприклад, зробити 20 штук, а залишки роздати в інші підрозділи, де теж є «Вампіри».
 
-Задачи:
+## Задачи
 
 - [ ]  обєднати документ старий для подовжувача + додати інформацію та дохрена фотографій про балансири.
 - [ ]  Создати список того, что и сколько ми купляємо чисто на проводки
@@ -44,25 +51,19 @@ sidebar_label: Подовжувачі
 
 ---
 
-**Роз'єм XT90 Amass (пара M+F)**
+## Деталі та посилання
 
-[https://prom.ua/ua/p2941335040-razem-xt90-amass.html](https://prom.ua/ua/p2941335040-razem-xt90-amass.html) 
+<div className={styles.tableWrap}>
 
-QS8-S Female
+| Деталь | Посилання | Примітки |
+| --- | --- | --- |
+| **Роз'єм XT90 Amass (пара M+F)** | [prom.ua: роз'єм XT90 Amass](https://prom.ua/ua/p2941335040-razem-xt90-amass.html) | — |
+| QS8-S Female | [radiocron.com.ua: силовий коннектор QS8-S](https://radiocron.com.ua/p2997026976-konnektor-qs8-silovoj.html) | — |
+| QS8-S Female | [prodrone.com.ua](https://prodrone.com.ua/ru/5300005158/) | here is much pricey |
+| sat4u version - **XT90 \|\|2х - роз’єм живлення 2х - 500Вх90А** | [sat4u.com.ua: XT90 2x роз’єм живлення](https://www.sat4u.com.ua/xt90-2h-roz-yem-zhivlennya-2h-500vh90a) | — |
+| **кабель 8AWG двухцветний 10м + 10м -** на 18 переходников | [audiojack.kiev.ua: силовий силіконовий кабель 8AWG](https://www.audiojack.kiev.ua/ua/kabelna-produktsiya-ua/kabel-zhyvlennya-dc/kabel-zhyvlennya-montazhnyj-sylikonovyj-8awg-1ch8-3mm2-gnuchkyj-1m-21-894g-2828.html) | — |
 
-[https://radiocron.com.ua/p2997026976-konnektor-qs8-silovoj.html](https://radiocron.com.ua/p2997026976-konnektor-qs8-silovoj.html)
-
-here is much pricey 
-
-[https://prodrone.com.ua/ru/5300005158/](https://prodrone.com.ua/ru/5300005158/) 
-
-sat4u version - **XT90 ||2х - роз’єм живлення 2х - 500Вх90А**
-
-[https://www.sat4u.com.ua/xt90-2h-roz-yem-zhivlennya-2h-500vh90a](https://www.sat4u.com.ua/xt90-2h-roz-yem-zhivlennya-2h-500vh90a) 
-
-**кабель 8AWG двухцветний 10м + 10м -** на 18 переходников
-
-[https://www.audiojack.kiev.ua/ua/kabelna-produktsiya-ua/kabel-zhyvlennya-dc/kabel-zhyvlennya-montazhnyj-sylikonovyj-8awg-1ch8-3mm2-gnuchkyj-1m-21-894g-2828.html](https://www.audiojack.kiev.ua/ua/kabelna-produktsiya-ua/kabel-zhyvlennya-dc/kabel-zhyvlennya-montazhnyj-sylikonovyj-8awg-1ch8-3mm2-gnuchkyj-1m-21-894g-2828.html) 
+</div>
 
 Информация по созданию подовжувачив.
 
@@ -70,24 +71,53 @@ sat4u version - **XT90 ||2х - роз’єм живлення 2х - 500Вх90А*
 
 ### Cable зарядки батарей вампир малой зарядной станции
 
+<div className={styles.gallery}>
+<figure className={styles.photo}>
+
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img9.jpg)
+
+</figure>
+<figure className={styles.photo}>
 
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img2.jpg)
 
+</figure>
+<figure className={styles.photo}>
+
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img3.jpg)
+
+</figure>
+<figure className={styles.photo}>
 
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img4.jpg)
 
+</figure>
+<figure className={styles.photo}>
+
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img5.jpg)
+
+</figure>
+<figure className={styles.photo}>
 
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img6.jpg)
 
+</figure>
+<figure className={styles.photo}>
+
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img7.jpg)
 
+</figure>
+<figure className={styles.photo}>
+
 ![image.png](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img8.jpg)
+
+</figure>
+</div>
 
 ---
 
 ### повний набір малої зарядної станції UP600+
 
 ![1000069545.jpg](../../../../../../../docs/01-outsourcing-engineering/simple-products/wire-extenders/images/wire-extenders-img1.jpg)
+
+</div>
