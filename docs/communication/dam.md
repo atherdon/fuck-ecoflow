@@ -3,7 +3,11 @@ title: Kakhovka dam
 sidebar_label: Kakhovka dam
 ---
 
+# Kakhovka dam
+
 I have a personal story about the destroyed dam in Kakhovka. This happened three years ago.
+
+## A new job and optimizing the work
 
 After several months without a job and deep in debt, I finally got a position as a Product Owner at a great German company.
 
@@ -14,6 +18,8 @@ So I started asking for help. I hired assistants for simple copy-paste and data 
 On weekends, I wrote detailed explanations of what I wanted to accomplish. This helped me find new people to test drive in the role.
 
 Over seven weeks, I optimized seven different processes. I used my own money for this. I still worked 168 hours a month. You could call it cheating, but it worked.
+
+## The candidate from Kakhovka
 
 One week, I reviewed candidates for a new position. I found a young girl and we started talking about the task. I gave her a long text explaining what I wanted to accomplish and what she needed to do that week.
 
@@ -38,6 +44,8 @@ I just hope she and her mother are okay.
 
 I was crying after chatting with her. After mobilization, I didn't speak with her again.
 I just hope she and her mother are fine...
+
+## My closing words
 
 **My closing words:**
 
