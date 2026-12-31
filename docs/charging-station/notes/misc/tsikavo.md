@@ -4,11 +4,15 @@ slug: /charging-station/information/misc/Tsikavo
 
 # Tsikavo
 
+## Contacts
+
 Targan
 
 Vyriy 093 758 83 32
 
 ---
+
+## Outreach to local UA companies
 
 So the second post about my ‘experiments’.
 
@@ -26,17 +30,18 @@ first time i collected 16 contacts. Second time 21. Few contacts was not message
 
 A lot of contacts didnt replied yet. Probably an old school or just not interested(for sure). While i can try to contact them in othe ways, but for it’s interesting to see the results.
 
-total number: 37 contacts
-
-replied with ‘Yes we will try to help’: 12
-
-no reply: 9
-
-didnt messaged 4(i will reach them in terms of stats only)
+| Result | Contacts |
+| --- | --- |
+| total number | 37 contacts |
+| replied with ‘Yes we will try to help’ | 12 |
+| no reply | 9 |
+| didnt messaged | 4(i will reach them in terms of stats only) |
 
 And this is related to MilTech…
 
 ---
+
+## Майстерня з нуля
 
 Ми зараз намагаемось зробити свою майстерню з нуля. Та як завжди - голі та босі 🙂
 
