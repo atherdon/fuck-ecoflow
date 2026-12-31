@@ -51,3 +51,11 @@ Both scripts now use `git diff --name-status -z`, which never quotes paths. The
 tests `rejects new local video files with non-ASCII names (git path quoting)`
 and `reports non-ASCII paths readably instead of git octal escapes` fail on the
 old scripts and pass on the fixed ones.
+
+## Bilingual documentation integrity
+
+`bilingual-docs-integrity.test.mjs` is discovered automatically by the same test command. It reads the current `docs/`, `i18n/`, `sidebars.js` and `docusaurus.config.js` without changing them. It checks English and Ukrainian page correspondence, front matter, unique document ids and URLs, sidebar and category references, navigation links, and Ukrainian sidebar translations. Unlike the helper-script tests, it uses the Docusaurus packages installed by `npm ci`.
+
+```bash
+node --test scripts/test/bilingual-docs-integrity.test.mjs
+```
