@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(spider): gallery for the Spider photos and labelled video links (EN + UK) [`#243`](https://github.com/atherdon/fuck-ecoflow/pull/243)
+- docs(spider): show the Spider photo page in a gallery grid [`#240`](https://github.com/atherdon/fuck-ecoflow/pull/240)
+- docs(wire-extenders): group the page into sections, tabulate parts, gallery for photos (EN + UK) [`#242`](https://github.com/atherdon/fuck-ecoflow/pull/242)
+- docs(inspiration): show the Florida Man photos in a gallery grid [`#241`](https://github.com/atherdon/fuck-ecoflow/pull/241)
 - docs(team): show the Our Distributed Laboratory photos in gallery grids [`#239`](https://github.com/atherdon/fuck-ecoflow/pull/239)
 - docs(completed cases): show the Number Three photo page in a gallery grid [`#238`](https://github.com/atherdon/fuck-ecoflow/pull/238)
 - docs(completed cases): show Case 03 photos in a gallery grid [`#237`](https://github.com/atherdon/fuck-ecoflow/pull/237)
@@ -880,6 +884,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update Oksana-Titova.md [`c5b7443`](https://github.com/atherdon/fuck-ecoflow/commit/c5b74437ad8ec280c6f40885b86a8b2e4a3de4fe)
 - Update link in intro.md to include 'telegram' [`8a6fdf0`](https://github.com/atherdon/fuck-ecoflow/commit/8a6fdf06048c072e182f3804771f4d09c8f682fd)
 - Update readme to remove sensitive information [`a78c28d`](https://github.com/atherdon/fuck-ecoflow/commit/a78c28dbe5a930416b9762143f8aca2e1da6907b)
+- chore(changelog): regenerate after merged pull request [`a9ad9b3`](https://github.com/atherdon/fuck-ecoflow/commit/a9ad9b323a0242fb2f95c88d3b16f052caa5c9b2)
 - chore(changelog): regenerate after merged pull request [`eed8267`](https://github.com/atherdon/fuck-ecoflow/commit/eed8267b1af97a34e98dde66bded3d8af4958704)
 - chore(changelog): regenerate after merged pull request [`31aa25d`](https://github.com/atherdon/fuck-ecoflow/commit/31aa25d688fa9a58a8cf4763dc6353b5c55cc21d)
 - chore(changelog): regenerate after merged pull request [`a17d20f`](https://github.com/atherdon/fuck-ecoflow/commit/a17d20fa27da98aae1e1ceb727fb526e4a0224ba)
