@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(communication): split the WB BeNeLux side story into sections [`#254`](https://github.com/atherdon/fuck-ecoflow/pull/254)
+- docs(communication): add headings to the volunteers notes [`#253`](https://github.com/atherdon/fuck-ecoflow/pull/253)
+- docs(communication): split the Shotgun with nets request into sections [`#252`](https://github.com/atherdon/fuck-ecoflow/pull/252)
+- docs(communication): split the Colin story into sections [`#248`](https://github.com/atherdon/fuck-ecoflow/pull/248)
+- docs(communication): split the story about two wounded soldiers into sections [`#251`](https://github.com/atherdon/fuck-ecoflow/pull/251)
 - docs(communication): add section headings to the Fine answer page [`#250`](https://github.com/atherdon/fuck-ecoflow/pull/250)
 - docs(communication): add section headings to the Situation update page [`#249`](https://github.com/atherdon/fuck-ecoflow/pull/249)
 - docs(communication): split the Kakhovka dam story into sections [`#247`](https://github.com/atherdon/fuck-ecoflow/pull/247)
@@ -781,6 +786,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`65587f6`](https://github.com/atherdon/fuck-ecoflow/commit/65587f6a0d367baa849d2d5bc9a98ee74ae3648f)
 - Mark tasks as completed in readme.md [`c8a36aa`](https://github.com/atherdon/fuck-ecoflow/commit/c8a36aab3a226735d726953f570d20ac3a1dd717)
 - Update intro.md [`a58f28d`](https://github.com/atherdon/fuck-ecoflow/commit/a58f28dd137f827a8dda6c3fb2894303425e71e1)
+- chore(changelog): regenerate after merged pull request [`8d9a33a`](https://github.com/atherdon/fuck-ecoflow/commit/8d9a33a6e358fc74c82debd91819c10fee7ecaba)
 - chore(changelog): regenerate after merged pull request [`ea24b62`](https://github.com/atherdon/fuck-ecoflow/commit/ea24b62b84d423a2dd3a6f37610935b26d59eacf)
 - chore(changelog): regenerate after merged pull request [`0950740`](https://github.com/atherdon/fuck-ecoflow/commit/09507400494cc83c2188412ed33a40fb1b50144b)
 - chore(changelog): regenerate after merged pull request [`2db9579`](https://github.com/atherdon/fuck-ecoflow/commit/2db9579745802f985ecdd231e71e9f05842e4657)
