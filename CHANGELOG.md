@@ -815,6 +815,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add files via upload [`74c22d8`](https://github.com/atherdon/fuck-ecoflow/commit/74c22d886280cf3ccda1d631f3152b0d1a540cfa)
 - Update readme.md [`92b038a`](https://github.com/atherdon/fuck-ecoflow/commit/92b038a8350f569fdb4bd8cab80b18267a2d60a4)
 - Add files via upload [`0f8441a`](https://github.com/atherdon/fuck-ecoflow/commit/0f8441a33686d23f081d437ae55f07130dd43b2e)
+- chore(changelog): regenerate after merged pull request [`827b270`](https://github.com/atherdon/fuck-ecoflow/commit/827b270bb76921b63554f2358a969253a2d332b7)
 - chore(changelog): regenerate after merged pull request [`512212f`](https://github.com/atherdon/fuck-ecoflow/commit/512212fbf9343217d4afcff0dfeb123df2ba4eab)
 - chore(changelog): regenerate after merged pull request [`c151266`](https://github.com/atherdon/fuck-ecoflow/commit/c151266fa42285573d52931452cd537c25a05854)
 - chore(docs-index): regenerate all-pages markdown list [`5cb8ebd`](https://github.com/atherdon/fuck-ecoflow/commit/5cb8ebda8a108c7120a485e92b6035976d742d53)
