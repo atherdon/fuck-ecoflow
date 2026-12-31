@@ -47,27 +47,27 @@ There are no hard feelings. I'm still friends with the founders and continue to 
 
 
 
-### my past articles
+### My past articles
 
-https://hackernoon.com/how-to-increase-your-newsletter-subscribers-7-proven-ways
+- [How to increase your newsletter subscribers: 7 proven ways](https://hackernoon.com/how-to-increase-your-newsletter-subscribers-7-proven-ways)
 
-https://hackernoon.com/email-marketing-and-how-to-curate-an-effective-business-newsletter
+- [Email marketing and how to curate an effective business newsletter](https://hackernoon.com/email-marketing-and-how-to-curate-an-effective-business-newsletter)
 
-https://hackernoon.com/5-reasons-why-newsletters-should-be-part-of-your-business-strategy?ref=hackernoon.com
+- [5 reasons why newsletters should be part of your business strategy](https://hackernoon.com/5-reasons-why-newsletters-should-be-part-of-your-business-strategy?ref=hackernoon.com)
 
-Businesses have messy emails series
-- https://hackernoon.com/preview/6a333ddca0e03024af4035ec
-- https://hackernoon.com/preview/6a333c88a0e03024af4035b6
+- Businesses have messy emails series
+  - [Businesses have messy emails series, preview 1](https://hackernoon.com/preview/6a333ddca0e03024af4035ec)
+  - [Businesses have messy emails series, preview 2](https://hackernoon.com/preview/6a333c88a0e03024af4035b6)
 
 
 ---
 
-Content ownership for emails: https://hackernoon.com/preview/6a333fbfa0e03024af40362f
+Content ownership for emails: [HackerNoon preview](https://hackernoon.com/preview/6a333fbfa0e03024af40362f)
 
 ---
 
-and muuuch more here: https://github.com/LLazyEmail/awesome-email-marketing
+and muuuch more here: [LLazyEmail/awesome-email-marketing](https://github.com/LLazyEmail/awesome-email-marketing)
 
 
 
-https://pq.hosting/en/providers/serverspace
+[pq.hosting: Serverspace provider page](https://pq.hosting/en/providers/serverspace)
