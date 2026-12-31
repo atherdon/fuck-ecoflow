@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- docs(team): show the Our Distributed Laboratory photos in gallery grids [`#239`](https://github.com/atherdon/fuck-ecoflow/pull/239)
+- docs(completed cases): show the Number Three photo page in a gallery grid [`#238`](https://github.com/atherdon/fuck-ecoflow/pull/238)
 - docs(completed cases): show Case 03 photos in a gallery grid [`#237`](https://github.com/atherdon/fuck-ecoflow/pull/237)
 - docs(reports): show the Plastic Fantastic report photos in a gallery grid [`#236`](https://github.com/atherdon/fuck-ecoflow/pull/236)
 - docs(antey-energy): show the Antey Energy photos in gallery grids [`#235`](https://github.com/atherdon/fuck-ecoflow/pull/235)
@@ -933,6 +935,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update readme.md [`b8a9961`](https://github.com/atherdon/fuck-ecoflow/commit/b8a99612aeff17f641e485a56c407ee10e1bb9d2)
 - Update README.md [`249a897`](https://github.com/atherdon/fuck-ecoflow/commit/249a897ef13234850ecbe6f22996ad1048c244f6)
 - Update intro.md [`bdc734f`](https://github.com/atherdon/fuck-ecoflow/commit/bdc734fb9fad340d3f00e2adc5ad757cfd517764)
+- chore(changelog): regenerate after merged pull request [`05a4407`](https://github.com/atherdon/fuck-ecoflow/commit/05a4407f7378ed1d574e6ed9d2437dbe7d16f3ed)
 - chore(changelog): regenerate after merged pull request [`2b9a11b`](https://github.com/atherdon/fuck-ecoflow/commit/2b9a11b85e1631a30ee1a540fabb72be14b713ca)
 - chore(changelog): regenerate after merged pull request [`d8d69a7`](https://github.com/atherdon/fuck-ecoflow/commit/d8d69a75c4599dd4122213391715c33db05b2c7a)
 - chore(changelog): regenerate after merged pull request [`8abb438`](https://github.com/atherdon/fuck-ecoflow/commit/8abb438266a6009dc31aac86e6533544338a3895)
