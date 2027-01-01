@@ -134,11 +134,12 @@ function collectSidebar(items, result = []) {
   return result;
 }
 
-test('site serves English by default and Ukrainian, with a language switcher', () => {
+test('site serves English by default, Ukrainian, and French, with a language switcher', () => {
   assert.equal(config.i18n.defaultLocale, 'en');
-  assert.deepEqual([...config.i18n.locales].sort(), ['en', 'uk']);
+  assert.deepEqual([...config.i18n.locales].sort(), ['en', 'fr', 'uk']);
   assert.equal(config.i18n.localeConfigs.en.htmlLang, 'en-US');
   assert.equal(config.i18n.localeConfigs.uk.htmlLang, 'uk-UA');
+  assert.equal(config.i18n.localeConfigs.fr.htmlLang, 'fr-FR');
   assert.ok(
     config.themeConfig.navbar.items.some(
       (item) => item.type === 'localeDropdown',
